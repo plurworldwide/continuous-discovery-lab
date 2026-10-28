@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "id": "dec-001",
+      "owner": "outcome_framer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T15:58:12.944707Z",
+      "history": [
+        {
+          "at": "2026-10-28T15:58:12.948715Z",
+          "by": "outcome_framer",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "No outcome proposed. I refused because the request had no business goal, no metrics and no evidence, so any causal chain would have been invented.",
+      "decided_by": "outcome_framer",
+      "stage": "frame",
+      "rationale": "An outcome needs a customer behavior, a business metric and a mechanism that links them. The input gave none of these, and the tree is empty. The job-search-tracker scenario in project memory is not evidence for this request. Using it would mean assuming a product and its customers. Picking a metric anyway, such as weekly pipeline updates or retention, would be a guess presented as a recommendation.",
+      "alternatives": [
+        "Retention rate or churn (business outcome): rejected because the team cannot move it directly, and there is no data on it.",
+        "Weekly active usage or pipeline-update rate (product outcome): rejected because no product or customer evidence supports it, so the mechanism would be assumed.",
+        "Usage of a specific feature (traction metric): rejected because it is too narrow and presumes a solution.",
+        "Proposing an outcome based on the job-search-tracker scenario in memory: rejected because that is project context, not evidence in this request.",
+        "refused: Request to propose \"the most valuable outcome from the background\" when no background, business goal, metrics, or evidence were provided. (You are guessing: there is no evidence linking any customer behavior to a business metric. The material has no business goal, no customer data, no product description and no baseline. Any outcome I proposed would have an invented mechanism. I need the business challenge and at least some customer or usage evidence.)"
+      ],
+      "uncertainty": "I don't know the product, the customers, the business goal or any baseline. I can't tell whether a valuable product outcome exists here until I see some evidence.",
+      "next_action": "Ask the PM for the business challenge, such as the revenue or retention problem. Also ask for any customer evidence, such as interview notes, usage data or support tickets. Then re-run the framing. If there is no data yet, run a few customer interviews first.",
+      "inputs": [
+        "request"
+      ],
+      "tools_used": [
+        "log_refusal"
+      ],
+      "artifacts": []
+    },
+    {
+      "id": "dec-002",
+      "owner": "outcome_framer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T16:01:31.250412Z",
+      "history": [
+        {
+          "at": "2026-10-28T16:01:31.250412Z",
+          "by": "outcome_framer",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "No outcome proposed. I refused for the second time because the request still has no business goal, metrics or evidence.",
+      "decided_by": "outcome_framer",
+      "stage": "frame",
+      "rationale": "An outcome needs a causal chain: IF a behavior increases, THEN a business metric moves, BECAUSE of a mechanism. The request, the tree and the evidence contain nothing to build that chain from. I did not treat project-scope notes from memory as evidence about the product. They are not customer or business data in this material. Using them would mean inventing the chain. The tree is still empty, so a refusal is the honest result.",
+      "alternatives": [
+        "Retention rate or churn (business outcome): rejected because it is lagging, the team cannot move it directly, and nothing in the material supports it.",
+        "Revenue growth (business outcome): rejected for the same reasons, and no revenue data was given.",
+        "Weekly active usage of a hypothetical feature (traction metric): rejected because it is too narrow, presumes a solution and is invented.",
+        "% of users who complete a key workflow weekly (product outcome): rejected because I don't know the product or the workflow. Proposing it would be a guess.",
+        "Proposing a low-confidence placeholder outcome: rejected because it would put an unsupported root on the tree.",
+        "refused: Request to propose \"the most valuable outcome from the background\", with no business goal, no current metrics and no evidence. (You are guessing: there is no material to link a customer behavior to a business metric. The request names no product, customer, goal or baseline, and the tree holds no evidence. Any outcome I proposed would have an invented behavior, metric and mechanism. Please provide a business goal, the product and customer, any current metrics, and some evidence such as interviews, analytics or support data.)"
+      ],
+      "uncertainty": "I don't know the product, the customer, the business goal, any baseline, or whether any evidence exists. Everything about the right outcome is unknown.",
+      "next_action": "The PM provides a business goal, the product and customer segment, any current metrics, and some initial evidence such as 3–5 customer interviews, analytics or support tickets. Then I re-run framing.",
+      "inputs": [
+        "request"
+      ],
+      "tools_used": [
+        "log_refusal"
+      ],
+      "artifacts": []
+    }
+  ]
+}

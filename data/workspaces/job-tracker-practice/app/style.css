@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6f5f2; color: #1d1d1b; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header { display: flex; align-items: baseline; gap: 12px; padding: 16px 20px; background: #fff; border-bottom: 1px solid #e3e1db; }
+header h1 { margin: 0; font-size: 18px; }
+#count { color: #6b6a66; font-size: 13px; }
+form { display: flex; flex-wrap: wrap; gap: 8px; padding: 16px 20px; }
+input, select, button { font: inherit; padding: 6px 9px; border: 1px solid #e3e1db; border-radius: 6px; background: #fff; }
+button { background: #2f5bd3; color: #fff; border-color: #2f5bd3; cursor: pointer; }
+#board { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; padding: 0 20px 20px; }
+.column { background: #efeee9; border-radius: 10px; padding: 10px; min-height: 120px; }
+.column h2 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #6b6a66; }
+.card { background: #fff; border-radius: 8px; padding: 8px 10px; margin-bottom: 8px; border: 1px solid #e3e1db; }
+.card b { display: block; }
+.card .meta { color: #6b6a66; font-size: 12px; }
+.card select { margin-top: 6px; width: 100%; padding: 3px 6px; font-size: 12px; }

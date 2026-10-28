@@ -1,0 +1,186 @@
+{
+  "session": 1,
+  "session_started": "2026-10-28T18:29:11",
+  "steps": {
+    "outcome": {
+      "messages": [
+        {
+          "role": "user",
+          "text": "Please review my work on this step.",
+          "at": "2026-10-28T18:29:11",
+          "session": 1,
+          "hint": false
+        },
+        {
+          "role": "coach",
+          "text": "You picked a behavior, not a feature or revenue, and that's a good start. Two questions before I say more. (1) If your team started counting this next week, what exactly would they count, and over what window? (2) Your node doesn't give a baseline or a target. Does the brief already give you a starting number? And in your chain, which link is the weakest: does more week-4 updating cause retention, or is it just retention measured another way?",
+          "at": "2026-10-28T18:29:32",
+          "session": 1,
+          "feedback": {
+            "reply": "You picked a behavior, not a feature or revenue, and that's a good start. Two questions before I say more. (1) If your team started counting this next week, what exactly would they count, and over what window? (2) Your node doesn't give a baseline or a target. Does the brief already give you a starting number? And in your chain, which link is the weakest: does more week-4 updating cause retention, or is it just retention measured another way?",
+            "strengths": [
+              {
+                "observed": "Increase the percentage of new users who actively update their job application pipeline during their fourth week after signup.",
+                "why": "It names a customer behavior, not a feature or a revenue figure, and the cohort (new users, week 4) is specific."
+              }
+            ],
+            "issues": [
+              {
+                "observed": "Increase the percentage of new users who actively update their job application pipeline during their fourth week after signup.",
+                "issue": "There is no target and no deadline, so no one can tell whether it succeeded. The brief already has relevant numbers (22% now, 31% a year ago) that you haven't used.",
+                "question": "What number by what date would count as success, and what evidence would back that target?"
+              },
+              {
+                "observed": "Customer retention improves, creating more opportunities to convert engaged users into Pro subscribers.",
+                "issue": "Week-4 updating is close to a restatement of retention, so the chain is circular. The link to Pro conversion is only assumed. The 25-application free cap and the median of 11 tracked applications may point to a different mechanism.",
+                "question": "Why would someone who updates in week 4 pay 8 EUR, and what do you know or not know about that link?"
+              },
+              {
+                "observed": "actively update their job application pipeline",
+                "issue": "'Actively' is undefined. It could mean one edit, a stage change or a new application.",
+                "question": "Which specific event in the product counts as an update?"
+              }
+            ]
+          }
+        },
+        {
+          "role": "user",
+          "text": "I would define the outcome as increasing the percentage of newly registered users who make at least one meaningful pipeline update during days 22–28 after signup, from 22% to 30% by the end of Q1 2027.\n\nA meaningful update would include adding a new application, changing an application's stage, or recording a follow-up. Simply opening the application would not count.\n\nThe 22% baseline comes from the product brief, although we need to verify whether the existing retention metric uses precisely this event definition.\n\nI agree that my causal hypothesis was partly circular. Week-4 engagement is itself a retention measure, so claiming that increased engagement causes increased retention doesn't explain much.\n\nMy revised hypothesis is that users stop maintaining their pipelines because the effort required to record and update applications exceeds the perceived value of doing so. Reducing that friction could increase meaningful engagement and improve longer-term retention.\n\nHowever, this is still a hypothesis, not a validated customer problem. We should investigate why users stop using Pipeline before deciding whether reducing friction is the right intervention.\n\nThe weakest link is the assumption that declining engagement reflects product friction rather than users completing, pausing, or abandoning their job search.",
+          "at": "2026-10-28T18:30:46",
+          "session": 1,
+          "hint": false
+        },
+        {
+          "role": "coach",
+          "text": "Big step up. You now have a window (days 22–28), a defined event, a baseline and a target, and you spotted the circularity yourself. Two things to push on. (1) Why 30%? Nothing in the brief says 22% to 30% is reachable in one quarter with 3 engineers. What would make that target defensible, or would a range be more honest until you've learned more? (2) Your outcome is still week-4 activity, which you said is a retention measure. Which earlier behavior could the team influence that would lead to week-4 updating? Think about the brief's note that the median user goes inactive after 11 applications. Also, how does this connect to the paid-subscriber goal, and which link there is assumed? Last point: you're right to call the friction idea a hypothesis. Remember that any interviews you run in practice are synthetic and won't validate it for real customers.",
+          "at": "2026-10-28T18:31:16",
+          "session": 1,
+          "feedback": {
+            "reply": "Big step up. You now have a window (days 22–28), a defined event, a baseline and a target, and you spotted the circularity yourself. Two things to push on. (1) Why 30%? Nothing in the brief says 22% to 30% is reachable in one quarter with 3 engineers. What would make that target defensible, or would a range be more honest until you've learned more? (2) Your outcome is still week-4 activity, which you said is a retention measure. Which earlier behavior could the team influence that would lead to week-4 updating? Think about the brief's note that the median user goes inactive after 11 applications. Also, how does this connect to the paid-subscriber goal, and which link there is assumed? Last point: you're right to call the friction idea a hypothesis. Remember that any interviews you run in practice are synthetic and won't validate it for real customers.",
+            "strengths": [
+              {
+                "observed": "make at least one meaningful pipeline update during days 22–28 after signup",
+                "why": "Precise window and event, so a team could count it next week."
+              },
+              {
+                "observed": "Simply opening the application would not count.",
+                "why": "Excludes a vanity action and sharpens the behavior."
+              },
+              {
+                "observed": "we need to verify whether the existing retention metric uses precisely this event definition",
+                "why": "You flagged that the baseline may not match your definition, so you didn't treat it as settled."
+              },
+              {
+                "observed": "The weakest link is the assumption that declining engagement reflects product friction rather than users completing, pausing, or abandoning their job search.",
+                "why": "You named the real causal risk. A user who lands a job is a success, not a retention failure."
+              }
+            ],
+            "issues": [
+              {
+                "observed": "from 22% to 30% by the end of Q1 2027",
+                "issue": "Unsupported target. The +8 points has no evidence behind it, so it is an invented number.",
+                "question": "What would make +8 points plausible? What would you need to learn first?"
+              },
+              {
+                "observed": "Reducing that friction could increase meaningful engagement and improve longer-term retention.",
+                "issue": "The outcome is still a lagging measure, and the link to paid subscribers is not addressed.",
+                "question": "What earlier customer behavior could you influence directly, and how would it connect to Pro conversion?"
+              }
+            ],
+            "score": {
+              "competency": "outcome_reasoning",
+              "score": 3,
+              "observed": "increasing the percentage of newly registered users who make at least one meaningful pipeline update during days 22–28 after signup, from 22% to 30% by the end of Q1 2027",
+              "rationale": "The outcome is measurable and behavioral with a defined window and baseline. The target is unsupported, the causal chain to paid subscribers is thin, and the metric is still close to retention itself."
+            }
+          }
+        }
+      ]
+    },
+    "tree_review": {
+      "messages": [
+        {
+          "role": "user",
+          "text": "Please review my whole tree.",
+          "at": "2026-10-28T18:48:17",
+          "session": 1
+        },
+        {
+          "role": "coach",
+          "text": "You have a tidy single thread from outcome to experiment, and the experiment is well specified. As a whole tree, though, it's thin, and the evidence doesn't yet carry the weight it's being asked to. Fix this first: opp-001 has no evidence, so the tree rests on a hunch. Your one opportunity, one solution and one assumption all assume that manual-entry effort is THE reason people leave. Before building further down, talk to real users about why they stopped using trackers and what went wrong in their last search. Treat any simulated interviews as practice, not validation.",
+          "at": "2026-10-28T18:48:50",
+          "session": 1,
+          "feedback": {
+            "summary": "You have a tidy single thread from outcome to experiment, and the experiment is well specified. As a whole tree, though, it's thin, and the evidence doesn't yet carry the weight it's being asked to. Fix this first: opp-001 has no evidence, so the tree rests on a hunch. Your one opportunity, one solution and one assumption all assume that manual-entry effort is THE reason people leave. Before building further down, talk to real users about why they stopped using trackers and what went wrong in their last search. Treat any simulated interviews as practice, not validation.",
+            "strengths": [
+              {
+                "observed": "Increase the percentage of new users who actively update their job application pipeline during their fourth week after signup.",
+                "why": "This is a specific, measurable customer behavior tied to the week-4 retention decline, not a feature or a revenue number."
+              },
+              {
+                "observed": "At least 4 of 8 users independently describe manual entry as a significant frustration, with concrete past examples",
+                "why": "The success signal has a threshold and asks for past behavior rather than opinions. Failure is also defined."
+              },
+              {
+                "observed": "It takes too much effort to keep my applications updated.",
+                "why": "It is phrased as a customer pain in the customer's voice, not as a solution."
+              }
+            ],
+            "node_comments": [
+              {
+                "node_id": "opp-001",
+                "observed": "It takes too much effort to keep my applications updated.",
+                "kind": "issue",
+                "comment": "Evidence is NONE, so this is a pure hypothesis. It is also the only opportunity, so you haven't compared it with anything. It's fairly broad too.",
+                "question": "What did customers say about their last job search that led you here, and what other needs might sit next to this one, such as what happens to applications after they are logged?"
+              },
+              {
+                "node_id": "sol-001",
+                "observed": "Automatically capture job details from job boards and add them to Pipeline.",
+                "kind": "issue",
+                "comment": "This is the only solution, so it is premature convergence. Check it against the constraints too: there is no LinkedIn API, and the build must fit in a quarter with 3 engineers. It also looks a lot like the CEO's Chrome extension.",
+                "question": "What are two or three materially different ways to reduce effort or keep users engaged, including a cheap non-software one? What would make this option win over them?"
+              },
+              {
+                "node_id": "asm-001",
+                "observed": "Users find manual application entry sufficiently frustrating that automatic capture would motivate them to continue using Pipeline.",
+                "kind": "issue",
+                "comment": "It bundles two beliefs: that entry is painful, and that fixing it would change retention. Only desirability is covered. Usability, feasibility (job-board capture without an API) and viability are missing. The u3/d3 ratings aren't backed by anything.",
+                "question": "Which assumption would sink this solution fastest if it were wrong, and is it really desirability?"
+              },
+              {
+                "node_id": "exp-001",
+                "observed": "Determine whether manual application entry is a significant reason users stop maintaining their job-search pipelines",
+                "kind": "question",
+                "comment": "Interviews are a sensible cheap test, but this one is framed around your solution. Asking about manual entry directly invites agreement. Stated enthusiasm can also differ from what people actually do.",
+                "question": "How could you ask about the last time they used or abandoned a tracker without mentioning manual entry, and what behavioral evidence could you check alongside what they say?"
+              },
+              {
+                "node_id": "out-001",
+                "observed": "Increase the percentage of new users who actively update their job application pipeline during their fourth week after signup.",
+                "kind": "issue",
+                "comment": "The outcome has no baseline or target, and the node says the baseline is unknown. The brief gives you a week-4 figure and its trend, so the gap is knowable.",
+                "question": "What number would you use as the baseline, and what change would count as success?"
+              }
+            ],
+            "gaps": [
+              "Opportunity layer has one node and no evidence; no sibling opportunities and no children for the broad one.",
+              "No opportunity comparison or target selection rationale.",
+              "Only one solution; no cheap or non-software option.",
+              "Assumptions cover only desirability; no usability, feasibility or viability, and the GDPR and API constraints are untouched.",
+              "The test is framed around your solution, so it could confirm your hunch without testing it.",
+              "No evidence nodes linked anywhere, so traceability stops at the opportunity. Nothing yet separates what users say from what they do.",
+              "Segments (career switchers, laid-off professionals, international graduates) aren't considered."
+            ],
+            "next_steps": [
+              "Run discovery interviews, real or simulated for practice, on recent stories: the last time something went wrong in their search, and the tools they tried and stopped using. Collect opportunities from what you hear, and link each to its evidence.",
+              "Restructure the opportunity layer into several specific opportunities, pick a target, and write down why.",
+              "Generate at least three different solutions for the target, including a cheap one, and compare them against the constraints.",
+              "Map assumptions across all four categories for the leading solution, re-rate them honestly, and design a test for the riskiest one with a decision for each result."
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

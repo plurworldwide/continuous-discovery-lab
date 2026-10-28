@@ -7,8 +7,14 @@ __pycache__/
 .pytest_cache/
 .playwright-mcp/
 
-# workspaces, the browser profile, logs and the Learning Journal: personal data
-data/
+# data/: only the discovery cases and the Learning Journal are tracked.
+# The browser profile (login sessions, cookies), logs, the agent sandbox and
+# server files stay on this machine.
+data/*
+!data/workspaces/
+!data/learning_journal.json
+data/workspaces/active.txt
+*.tmp
 
 # CLI exports
 *-tree.json

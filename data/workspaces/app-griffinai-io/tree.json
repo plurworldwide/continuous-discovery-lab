@@ -1,0 +1,2754 @@
+{
+  "nodes": [
+    {
+      "id": "ev-001",
+      "owner": "research-agent",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:52:21.175975Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:52:21.175975Z",
+          "by": "research-agent",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": true,
+      "quote": "Since its early access release, Griffin AI has attracted more than 265,000 sign-ups, facilitated the creation of 15,000+ community-built agents, and processed over 5.2 million requests.",
+      "source": "web:cryptobriefing.com",
+      "source_ref": "https://cryptobriefing.com/griffin-ai-officially-launches-agent-builder-with-15000-community-built-agents/",
+      "date": "2026-10-28",
+      "segment": "crypto/DeFi builders and analysts",
+      "context": null,
+      "limitations": "Paid press release (Chainwire, Sept 2025) hosted on a third-party site; signups are not active users; unverified.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ev-002",
+      "owner": "research-agent",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:52:22.346310Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:52:22.346310Z",
+          "by": "research-agent",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": true,
+      "quote": "Anyone can start building no-code, crypto-native agents for free in just minutes.",
+      "source": "web:cryptobriefing.com",
+      "source_ref": "https://cryptobriefing.com/griffin-ai-officially-launches-agent-builder-with-15000-community-built-agents/",
+      "date": "2026-10-28",
+      "segment": "non-technical creators",
+      "context": null,
+      "limitations": "Press release; marketing claim about ease and cost, not tested.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ev-003",
+      "owner": "research-agent",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:52:23.999204Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:52:23.999204Z",
+          "by": "research-agent",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": true,
+      "quote": "While last year focused on the agent builder and playground, we have moved significantly into B2B and B2B2C applications.",
+      "source": "web:blog.griffinai.io",
+      "source_ref": "https://blog.griffinai.io/news/first-community-AMA-2026-recap",
+      "date": "2026-10-28",
+      "segment": "DeFi protocols (B2B/B2B2C)",
+      "context": null,
+      "limitations": "Founder statement in AMA, Feb 2026; direction as of then, may have changed by Oct 2026.",
+      "confidence": "high"
+    },
+    {
+      "id": "ev-004",
+      "owner": "research-agent",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:52:25.167532Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:52:25.167532Z",
+          "by": "research-agent",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": true,
+      "quote": "The B2B implementations and Griffin X are our main focus for the next six months.",
+      "source": "web:blog.griffinai.io",
+      "source_ref": "https://blog.griffinai.io/news/first-community-AMA-2026-recap",
+      "date": "2026-10-28",
+      "segment": "DeFi protocols and retail crypto users",
+      "context": null,
+      "limitations": "Stated Feb 2026; no public evidence found on whether these shipped.",
+      "confidence": "high"
+    },
+    {
+      "id": "ev-005",
+      "owner": "research-agent",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:52:26.369026Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:52:26.369026Z",
+          "by": "research-agent",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": true,
+      "quote": "It is essentially an AI cryptocurrency investment advisor and portfolio manager—think of it like a hedge fund managed by an AI.",
+      "source": "web:blog.griffinai.io",
+      "source_ref": "https://blog.griffinai.io/news/first-community-AMA-2026-recap",
+      "date": "2026-10-28",
+      "segment": "retail crypto investors",
+      "context": null,
+      "limitations": "Describes Griffin X, a planned staged release; status unknown.",
+      "confidence": "high"
+    },
+    {
+      "id": "ev-006",
+      "owner": "research-agent",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:52:27.559453Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:52:27.559453Z",
+          "by": "research-agent",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": true,
+      "quote": "It's often hard for the outside world to see this because it happens on our platform rather than on-chain.",
+      "source": "web:blog.griffinai.io",
+      "source_ref": "https://blog.griffinai.io/news/first-community-AMA-2026-recap",
+      "date": "2026-10-28",
+      "segment": "token holders / community",
+      "context": null,
+      "limitations": "Founder admits usage metrics are not externally verifiable.",
+      "confidence": "high"
+    },
+    {
+      "id": "ev-007",
+      "owner": "research-agent",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:52:29.160273Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:52:29.160273Z",
+          "by": "research-agent",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": true,
+      "quote": "20+ billion OpenAI model tokens processed across two recognized usage thresholds",
+      "source": "web:techbullion.com",
+      "source_ref": "https://techbullion.com/griffin-ai-announces-partnership-with-openai-and-receives-usage-milestone-trophy-recognizing-20-billion-tokens-processed/",
+      "date": "2026-10-28",
+      "segment": "platform usage",
+      "context": null,
+      "limitations": "Company-submitted press release, Feb 2026; measures LLM cost consumed, not users or retention.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ev-008",
+      "owner": "research-agent",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:52:30.410234Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:52:30.410234Z",
+          "by": "research-agent",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": true,
+      "quote": "Griffin AI, a Binance Alpha project, crashed by 90% just a day after its launch.",
+      "source": "web:www.cryptopolitan.com",
+      "source_ref": "https://www.cryptopolitan.com/griffin-ai-crash-unauthorized-gain-minting/",
+      "date": "2026-10-28",
+      "segment": "token holders",
+      "context": null,
+      "limitations": "Journalist report, not the company's words or a user's; classified here only because the tool offers two kinds. Not a customer voice.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ev-009",
+      "owner": "research-agent",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:52:31.908583Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:52:31.908583Z",
+          "by": "research-agent",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": true,
+      "quote": "Users holding a minimum balance of $GAIN qualify for premium agents, advanced platform features, and expanded capacity in the Agent Builder",
+      "source": "web:www.kucoin.com",
+      "source_ref": "https://www.kucoin.com/blog/bd-gain-griffinai-deep-dive-market-analysis",
+      "date": "2026-10-28",
+      "segment": "premium users / token holders",
+      "context": null,
+      "limitations": "Exchange-authored promotional explainer, likely derived from company material; not the company's own domain.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ev-010",
+      "owner": "research-agent",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:52:32.834251Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:52:32.834251Z",
+          "by": "research-agent",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": true,
+      "quote": "Builders can still rely on 4.1 when they need quick conversational agents.",
+      "source": "web:blog.griffinai.io",
+      "source_ref": "https://blog.griffinai.io/news/griffin-ai-september-2025-update",
+      "date": "2026-10-28",
+      "segment": "agent builders",
+      "context": null,
+      "limitations": "Company blog, Sept 2025; shows multi-model offering.",
+      "confidence": "high"
+    },
+    {
+      "id": "ev-011",
+      "owner": "research-agent",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:52:33.910395Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:52:33.910395Z",
+          "by": "research-agent",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": true,
+      "quote": "Sep 21, 2025 $3.24M raised in a private placement round.",
+      "source": "web:www.caplight.com",
+      "source_ref": "https://www.caplight.com/company/griffinai",
+      "date": "2026-10-28",
+      "segment": "investors",
+      "context": null,
+      "limitations": "Data aggregator estimate; investors undisclosed; valuation of $27M is an estimate.",
+      "confidence": "low"
+    },
+    {
+      "id": "dec-001",
+      "owner": "desk_researcher",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-003",
+        "ev-004",
+        "ev-006",
+        "ev-001",
+        "ev-008"
+      ],
+      "created_at": "2026-10-28T17:53:10.057985Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:53:10.057985Z",
+          "by": "desk_researcher",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "I wrote a company brief on Griffin AI, a no-code AI agent builder for DeFi. I recorded 11 findings across 6 sites, but all are company claims or press. I found no real customer voice.",
+      "decided_by": "desk_researcher",
+      "stage": "research",
+      "rationale": "The app page was a JavaScript shell with only a title. I built the picture from the company blog, paid press releases, an exchange explainer, Caplight and a Cryptopolitan news report. The strongest and most useful signals are the founder's Feb 2026 AMA, which moves the focus to B2B and Griffin X, and the Sept 2025 token exploit. The metrics (265K sign-ups, 20B tokens, 57% growth) measure sign-ups and LLM consumption, not retention or active use.",
+      "alternatives": [
+        "Keep searching for reviews (G2, Reddit, Trustpilot): two searches found nothing, so I stopped rather than spend more budget.",
+        "Fetch BeInCrypto and CoinMarketCap for community sentiment: both were blocked (403 and 404).",
+        "Record press articles as customer voice: rejected because they are journalists, not customers.",
+        "Use the social channels (X, Telegram, Discord): not accessible without logging in or running JavaScript."
+      ],
+      "uncertainty": "There is no independent user evidence, so praise and complaint balance can't be assessed. The recorded findings are tagged by the tool as expert_observation, not customer_voice; ev-008 and ev-011 are third-party reports, not company statements, and I only tagged them company_claim because the tool offers two kinds. The latest company news after Feb 2026 is missing (nothing from Mar to Oct 2026). Funding and headcount come from an aggregator estimate. The in-app Playground experience, pricing page, docs and careers page were not seen. The exploit details come from a single news report.",
+      "next_action": "Interview actual Griffin AI users (builders and TEA users) from the Discord or Telegram community and the app's user base. Ask the team for retention, activation and paid-conversion data, and check whether Griffin X and the B2B protocol agents shipped. Use those to decide whether the goal should be activation of new builders, retention, or paid conversion.",
+      "inputs": [
+        "https://app.griffinai.io/en/main/playground",
+        "public web"
+      ],
+      "tools_used": [
+        "fetch_page",
+        "WebSearch",
+        "record_finding",
+        "write_company_brief"
+      ],
+      "artifacts": [
+        "ev-001",
+        "ev-002",
+        "ev-003",
+        "ev-004",
+        "ev-005",
+        "ev-006",
+        "ev-007",
+        "ev-008",
+        "ev-009",
+        "ev-010",
+        "ev-011"
+      ]
+    },
+    {
+      "id": "ev-012",
+      "owner": "analyzer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:56:17.512148Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:56:17.512148Z",
+          "by": "analyzer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": false,
+      "quote": "[/en/main/playground] (friction) Opening the playground link, which is the product's headline feature, redirects to the sign-in page. There is no public demo, preview or sample agent. A visitor can't see what the product does without registering.",
+      "source": "analysis:app.griffinai.io",
+      "source_ref": "/en/main/playground",
+      "date": "2026-10-28",
+      "segment": "prospective customers evaluating the product",
+      "context": null,
+      "limitations": "an expert walkthrough, not a customer",
+      "confidence": "high"
+    },
+    {
+      "id": "ev-013",
+      "owner": "analyzer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:56:19.037166Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:56:19.037700Z",
+          "by": "analyzer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": false,
+      "quote": "[/en/auth/sign-in] (missing_motivation) The sign-in page says only \"Welcome to Griffin AI\" and \"Enter your credentials\". It has no tagline, no explanation of what Griffin is and no link to a marketing site, docs, pricing or features. A visitor who arrives here directly learns nothing about the product. The \"Email is required\" error shows before the user has typed anything, and the Sign in button is disabled.",
+      "source": "analysis:app.griffinai.io",
+      "source_ref": "/en/auth/sign-in",
+      "date": "2026-10-28",
+      "segment": "first-time visitors",
+      "context": null,
+      "limitations": "an expert walkthrough, not a customer",
+      "confidence": "high"
+    },
+    {
+      "id": "ev-014",
+      "owner": "analyzer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:56:20.601296Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:56:20.601296Z",
+          "by": "analyzer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": false,
+      "quote": "[/en/auth/sign-up] (misunderstanding) Registration needs email, username, password and password confirmation, so the account is created before the user sees any value. The only sign-up incentive is \"Get 500 bonus points with referral code\". The page doesn't say what points are or what they buy. There is no social or wallet sign-up, even though the audience is crypto-native.",
+      "source": "analysis:app.griffinai.io",
+      "source_ref": "/en/auth/sign-up",
+      "date": "2026-10-28",
+      "segment": "crypto-native non-technical creators",
+      "context": null,
+      "limitations": "an expert walkthrough, not a customer",
+      "confidence": "medium"
+    },
+    {
+      "id": "ev-015",
+      "owner": "analyzer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:56:22.368565Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:56:22.368565Z",
+          "by": "analyzer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "category": "expert_observation",
+      "verbatim": false,
+      "quote": "[/en/auth/terms-and-conditions] (bug) The terms-and-conditions link in the sign-in and sign-up footers opens a page that renders blank. The accessibility snapshot is empty and the screenshot shows an empty white panel. The page title is \"The World's First On-Chain Network for AI Agents\", the only positioning statement a visitor sees. Users can't read the terms they agree to by continuing. The browser console also logged a failed WebSocket connection to api.griffinai.io.",
+      "source": "analysis:app.griffinai.io",
+      "source_ref": "/en/auth/terms-and-conditions",
+      "date": "2026-10-28",
+      "segment": "cautious sign-ups, especially crypto users wary of risk",
+      "context": null,
+      "limitations": "an expert walkthrough, not a customer",
+      "confidence": "medium"
+    },
+    {
+      "id": "dec-002",
+      "owner": "analyzer",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-012",
+        "ev-013",
+        "ev-014",
+        "ev-015"
+      ],
+      "created_at": "2026-10-28T17:56:36.186416Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:56:36.186416Z",
+          "by": "analyzer",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "Logged-out walkthrough of Griffin AI's public auth pages; recorded 4 observations (ev-012 to ev-015).",
+      "decided_by": "analyzer",
+      "stage": "walkthrough",
+      "rationale": "The app domain exposes only auth screens to anonymous visitors. Those screens show no value proposition, no demo and a blank terms page, which are real barriers to deciding to sign up.",
+      "alternatives": [
+        "Creating an account to explore the playground: refused by the task rules.",
+        "Searching for the marketing site: outside the stated scope of the app domain."
+      ],
+      "uncertainty": "Only 4 observations, below the 10 to 20 target, because little is public. Landing-page and docs coverage is missing. The blank terms page may be a rendering quirk. This is an expert walkthrough, not customer evidence.",
+      "next_action": "Interview recent sign-ups or churned users about what convinced them to register and what they found in the first session. Separately, review the public marketing site and docs.",
+      "inputs": [
+        "https://app.griffinai.io/en/main/playground"
+      ],
+      "tools_used": [
+        "browser_navigate",
+        "browser_snapshot",
+        "browser_click",
+        "browser_console_messages",
+        "browser_take_screenshot",
+        "record_observation",
+        "write_report"
+      ],
+      "artifacts": [
+        "ev-012",
+        "ev-013",
+        "ev-014",
+        "ev-015"
+      ]
+    },
+    {
+      "id": "out-001",
+      "owner": "outcome-framer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:56:49.210540Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:56:49.210540Z",
+          "by": "outcome-framer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        },
+        {
+          "at": "2026-10-28T17:57:04.617621Z",
+          "by": "autopilot",
+          "from_status": "proposed",
+          "to_status": "active",
+          "reason": "autopilot accepted the proposed outcome",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "outcome",
+      "status": "active",
+      "metric": "% of new sign-ups who complete a meaningful agent interaction (run or chat with an agent in the Playground, own or community) within 7 days of registering",
+      "metric_kind": "product",
+      "measurement": "Weekly sign-up cohorts. Numerator: accounts that send at least one prompt that gets a completed agent response in the Playground within 7 days of account creation. Denominator: all new accounts created that week. Exclude flagged automated or referral-farming accounts if they can be identified. Report per cohort and as a 4-week rolling average.",
+      "baseline": null,
+      "target": null,
+      "window": null,
+      "causal_chain": {
+        "behavior": "New sign-ups reach a first real agent interaction soon after registering, instead of creating an account and never using it.",
+        "business_metric": "Paying or premium conversion (fiat or GAIN-funded credits), and retained active users. B2B protocol deals also depend on a real user base.",
+        "because": "Value is only visible after registration. The playground is gated, there is no demo, and the auth pages explain nothing (ev-012, ev-013, ev-014). Users who see output from an agent should understand the value and be more likely to return, hold GAIN for premium, or build. Users who never get there cannot convert. Every later step, including premium conversion and B2B reach, depends on this first step."
+      },
+      "confidence": "low",
+      "open_questions": [
+        "Measure the baseline of the 7-day activation rate for new sign-ups. The material has no activation data.",
+        "Measure the baseline of 30/60/90-day active users among the 265K sign-ups.",
+        "Unverified: that first-week activation predicts retention and paid conversion. No cohort data was seen.",
+        "Unverified: that the activation gap comes from the gated, unexplained entry flow. The walkthrough was logged-out only and did not cover onboarding after login.",
+        "Unknown: whether the 57% MoM growth and the 20B tokens reflect real human users or XP/airdrop-driven automated activity. This could distort the metric.",
+        "Unknown: who pays and how (fiat vs GAIN), and whether Premium exists as a meaningful revenue source.",
+        "Unknown: whether the post-Feb 2026 focus on B2B and Griffin X changes which users matter most. The retail Playground may no longer be the priority.",
+        "No genuine customer voice exists. Interview recent sign-ups, both those who activated and those who did not."
+      ]
+    },
+    {
+      "id": "dec-003",
+      "owner": "outcome_framer",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-001",
+        "ev-012",
+        "ev-013",
+        "ev-014",
+        "ev-004",
+        "ev-007"
+      ],
+      "created_at": "2026-10-28T17:57:04.611109Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:57:04.611109Z",
+          "by": "outcome_framer",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "Proposed a low-confidence product outcome: the share of new sign-ups who complete a real agent interaction within 7 days. No baseline or target is given because the material has none.",
+      "decided_by": "outcome_framer",
+      "stage": "frame",
+      "rationale": "The request and goals were empty, so I had to choose from the background. Activation is the one behavior the team can influence that every route depends on: premium and token demand, B2B reach, and Griffin X. There is a large sign-up count (265K) with no usage or retention data. The logged-out walkthrough shows a gated product with no demo and no value explanation before registration (ev-012 to ev-014). The metric is a generic core behavior, not a single feature, so it doesn't presume a solution.",
+      "alternatives": [
+        "Revenue, GAIN price, or token burn/buyback volume (business): lagging and not directly movable by the team. Token price is also dominated by the exploit and by market factors.",
+        "Total sign-ups (traction/vanity): ignores whether users get value, and the referral points may inflate it.",
+        "Number of agents built or Community Agents gallery views (traction): too narrow, and presumes the builder or gallery is the route to value.",
+        "TEA/swap executions per user (traction): feature-specific, and we have no evidence users trust it with funds.",
+        "Weekly active users or 30-day retention (product): a better long-term root, but with no activity data it can't be defined or baselined yet. Revisit once activation data exists.",
+        "Launch Griffin X, add a demo, or fix the terms page (feature outputs): refused as roots. They are solution ideas for the tree below the outcome."
+      ],
+      "uncertainty": "All evidence is company claims, press, or a logged-out expert walkthrough, with no customer voice. The links from activation to retention to paid conversion are assumed. The usage figures (57% growth, 20B tokens) may be automated or incentive-driven. After Feb 2026 the company's focus moved to B2B and Griffin X, so the retail activation funnel may not be the strategic priority. Confidence is low.",
+      "next_action": "Ask the team for product analytics: the sign-up to first agent interaction funnel and 30/60/90-day activity, split human vs automated. Then interview 5 to 8 recent sign-ups who did not activate, and 5 to 8 who did. Also confirm with the PM whether B2B or retail is the priority segment.",
+      "inputs": [
+        "request",
+        "background"
+      ],
+      "tools_used": [
+        "propose_outcome"
+      ],
+      "artifacts": [
+        "out-001"
+      ]
+    },
+    {
+      "id": "dec-004",
+      "owner": "autopilot",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:57:04.619621Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:57:04.619621Z",
+          "by": "autopilot",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "decision",
+      "what_changed": "approved outcome out-001: % of new sign-ups who complete a meaningful agent interaction (run or chat with an agent in the Playground, own or community) within 7 days of registering",
+      "decided_by": "autopilot",
+      "stage": "frame",
+      "rationale": "Accepted the Outcome Framer's proposal (confidence low). A PM would verify the baseline and the causal chain with real data before committing.",
+      "alternatives": [
+        "Revenue, GAIN price, or token burn/buyback volume (business): lagging and not directly movable by the team. Token price is also dominated by the exploit and by market factors.",
+        "Total sign-ups (traction/vanity): ignores whether users get value, and the referral points may inflate it.",
+        "Number of agents built or Community Agents gallery views (traction): too narrow, and presumes the builder or gallery is the route to value.",
+        "TEA/swap executions per user (traction): feature-specific, and we have no evidence users trust it with funds.",
+        "Weekly active users or 30-day retention (product): a better long-term root, but with no activity data it can't be defined or baselined yet. Revisit once activation data exists.",
+        "Launch Griffin X, add a demo, or fix the terms page (feature outputs): refused as roots. They are solution ideas for the tree below the outcome."
+      ],
+      "uncertainty": "Measure the baseline of the 7-day activation rate for new sign-ups. The material has no activation data.; Measure the baseline of 30/60/90-day active users among the 265K sign-ups.; Unverified: that first-week activation predicts retention and paid conversion. No cohort data was seen.; Unverified: that the activation gap comes from the gated, unexplained entry flow. The walkthrough was logged-out only and did not cover onboarding after login.; Unknown: whether the 57% MoM growth and the 20B tokens reflect real human users or XP/airdrop-driven automated activity. This could distort the metric.; Unknown: who pays and how (fiat vs GAIN), and whether Premium exists as a meaningful revenue source.; Unknown: whether the post-Feb 2026 focus on B2B and Griffin X changes which users matter most. The retail Playground may no longer be the priority.; No genuine customer voice exists. Interview recent sign-ups, both those who activated and those who did not.",
+      "next_action": null,
+      "inputs": [],
+      "tools_used": [],
+      "artifacts": []
+    },
+    {
+      "id": "opp-001",
+      "owner": "opportunity-finder",
+      "parent_id": "out-001",
+      "evidence_ids": [
+        "ev-012",
+        "ev-013",
+        "ev-014"
+      ],
+      "created_at": "2026-10-28T17:57:13.078525Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:57:13.078525Z",
+          "by": "opportunity-finder",
+          "from_status": null,
+          "to_status": "candidate",
+          "reason": "created",
+          "previous": null
+        },
+        {
+          "at": "2026-10-28T17:57:49.647938Z",
+          "by": "opportunity-prioritizer",
+          "from_status": "candidate",
+          "to_status": "candidate",
+          "reason": "ranked #1: Broadest and best-evidenced: three observations of one gap (gated playground, empty auth page, unexplained incentive), and it sits at the start of the causal chain.",
+          "previous": null
+        },
+        {
+          "at": "2026-10-28T17:57:58.055164Z",
+          "by": "autopilot",
+          "from_status": "candidate",
+          "to_status": "active",
+          "reason": "autopilot accepted the Prioritizer's recommendation",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "opportunity",
+      "status": "active",
+      "phrasing": "I can't tell what this product does or what I'd get out of it before I commit to signing up.",
+      "opp_type": "misunderstanding",
+      "segment": "first-time visitors and crypto-native non-technical creators",
+      "assumptions": [
+        "Visitors actually bounce because of this; no funnel or session data shows it",
+        "Visitors arrive at auth pages cold rather than via a marketing site that already explains the product",
+        "Evidence is from a single expert walkthrough, not customers"
+      ],
+      "reach_estimate": "Potentially most new sign-ups and visitors, since every path to the playground goes through the gated auth pages. Unquantified; no baseline.",
+      "rank": 1,
+      "rank_rationale": "Broadest and best-evidenced: three observations of one gap (gated playground, empty auth page, unexplained incentive), and it sits at the start of the causal chain.",
+      "assessment": {
+        "impact": "high",
+        "severity": "high",
+        "frequency": "high",
+        "evidence_quality": "medium",
+        "strategic_relevance": "high"
+      },
+      "not_now": false
+    },
+    {
+      "id": "opp-002",
+      "owner": "opportunity-finder",
+      "parent_id": "out-001",
+      "evidence_ids": [
+        "ev-015",
+        "ev-008"
+      ],
+      "created_at": "2026-10-28T17:57:15.261775Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:57:15.261775Z",
+          "by": "opportunity-finder",
+          "from_status": null,
+          "to_status": "candidate",
+          "reason": "created",
+          "previous": null
+        },
+        {
+          "at": "2026-10-28T17:57:49.647938Z",
+          "by": "opportunity-prioritizer",
+          "from_status": "candidate",
+          "to_status": "candidate",
+          "reason": "ranked #3: There is a real blank terms page and token-crash press, but no customer voice on trust. How much it affects sign-up or first use is unclear.",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "opportunity",
+      "status": "candidate",
+      "phrasing": "I'm wary of handing over my details to a crypto project when I can't read the terms and I've seen the token crash.",
+      "opp_type": "anxiety",
+      "segment": "cautious sign-ups, crypto users wary of risk",
+      "assumptions": [
+        "Users know about or care about the 90% token crash",
+        "Blank terms page actually deters sign-up or first use",
+        "Wariness is about the platform rather than just the token"
+      ],
+      "reach_estimate": "Unknown; likely a minority of sign-ups, concentrated among risk-aware crypto users. Evidence is expert-observed only.",
+      "rank": 3,
+      "rank_rationale": "There is a real blank terms page and token-crash press, but no customer voice on trust. How much it affects sign-up or first use is unclear.",
+      "assessment": {
+        "impact": "medium",
+        "severity": "medium",
+        "frequency": "unknown",
+        "evidence_quality": "low",
+        "strategic_relevance": "medium"
+      },
+      "not_now": false
+    },
+    {
+      "id": "opp-003",
+      "owner": "opportunity-finder",
+      "parent_id": "out-001",
+      "evidence_ids": [
+        "ev-014"
+      ],
+      "created_at": "2026-10-28T17:57:17.758813Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:57:17.758813Z",
+          "by": "opportunity-finder",
+          "from_status": null,
+          "to_status": "candidate",
+          "reason": "created",
+          "previous": null
+        },
+        {
+          "at": "2026-10-28T17:57:49.647938Z",
+          "by": "opportunity-prioritizer",
+          "from_status": "candidate",
+          "to_status": "candidate",
+          "reason": "ranked #2: Account creation before any value is on the direct path to a first interaction, but it rests on one observation and may overlap with opp-001. Whether it makes people drop off is unknown.",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "opportunity",
+      "status": "candidate",
+      "phrasing": "I had to fill out a full email, username and password form for a crypto product before seeing anything work.",
+      "opp_type": "friction",
+      "segment": "crypto-native non-technical creators",
+      "assumptions": [
+        "The audience prefers wallet or social login; not shown",
+        "Form length causes drop-off before registration completes",
+        "This is about sign-up completion, which sits slightly upstream of the outcome, since the outcome counts only registered users"
+      ],
+      "reach_estimate": "All registrants pass through it, but its effect on interaction is unknown. Single source, weak hypothesis.",
+      "rank": 2,
+      "rank_rationale": "Account creation before any value is on the direct path to a first interaction, but it rests on one observation and may overlap with opp-001. Whether it makes people drop off is unknown.",
+      "assessment": {
+        "impact": "medium",
+        "severity": "medium",
+        "frequency": "high",
+        "evidence_quality": "low",
+        "strategic_relevance": "medium"
+      },
+      "not_now": false
+    },
+    {
+      "id": "opp-004",
+      "owner": "opportunity-finder",
+      "parent_id": "opp-001",
+      "evidence_ids": [
+        "ev-012"
+      ],
+      "created_at": "2026-10-28T17:57:20.615389Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:57:20.615389Z",
+          "by": "opportunity-finder",
+          "from_status": null,
+          "to_status": "candidate",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "opportunity",
+      "status": "candidate",
+      "phrasing": "I can't see what an agent actually does or what the output looks like without registering first.",
+      "opp_type": "unmet_need",
+      "segment": "prospective customers evaluating the product",
+      "assumptions": [
+        "Visitors want to see value before registering",
+        "Single walkthrough observation; no customer voice"
+      ],
+      "reach_estimate": "All logged-out visitors who click the playground link. Share who leave because of it is unknown.",
+      "rank": null,
+      "rank_rationale": null,
+      "assessment": null,
+      "not_now": false
+    },
+    {
+      "id": "opp-005",
+      "owner": "opportunity-finder",
+      "parent_id": "opp-001",
+      "evidence_ids": [
+        "ev-014"
+      ],
+      "created_at": "2026-10-28T17:57:22.271598Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:57:22.271598Z",
+          "by": "opportunity-finder",
+          "from_status": null,
+          "to_status": "candidate",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "opportunity",
+      "status": "candidate",
+      "phrasing": "I was offered 500 bonus points but I don't know what points are or what they get me.",
+      "opp_type": "misunderstanding",
+      "segment": "crypto-native non-technical creators",
+      "assumptions": [
+        "Points are not explained elsewhere in the product",
+        "Points would motivate a first interaction if understood"
+      ],
+      "reach_estimate": "Users who see the sign-up page; those with a referral code are most exposed. Single source, weak hypothesis.",
+      "rank": null,
+      "rank_rationale": null,
+      "assessment": null,
+      "not_now": false
+    },
+    {
+      "id": "opp-006",
+      "owner": "opportunity-finder",
+      "parent_id": "opp-001",
+      "evidence_ids": [
+        "ev-013"
+      ],
+      "created_at": "2026-10-28T17:57:24.275554Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:57:24.275554Z",
+          "by": "opportunity-finder",
+          "from_status": null,
+          "to_status": "candidate",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "opportunity",
+      "status": "candidate",
+      "phrasing": "I landed on the sign-in page and it just says \"Welcome\" and \"Enter your credentials\". I have no idea what Griffin is or why I'd sign in.",
+      "opp_type": "missing_motivation",
+      "segment": "first-time visitors arriving directly at auth pages",
+      "assumptions": [
+        "A meaningful share of visitors arrive directly at auth pages, for example via the playground link",
+        "Single walkthrough observation"
+      ],
+      "reach_estimate": "Everyone redirected from the gated playground, plus direct arrivals. Unquantified.",
+      "rank": null,
+      "rank_rationale": null,
+      "assessment": null,
+      "not_now": false
+    },
+    {
+      "id": "dec-005",
+      "owner": "opportunity_finder",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-012",
+        "ev-013",
+        "ev-014",
+        "ev-015"
+      ],
+      "created_at": "2026-10-28T17:57:37.404662Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:57:37.404662Z",
+          "by": "opportunity_finder",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "Added 6 opportunities under out-001: one broad (\"can't tell what this does before committing\", opp-001) with 3 specific children (opp-004, 005, 006), plus a trust/anxiety opportunity (opp-002) and a sign-up effort friction (opp-003).",
+      "decided_by": "opportunity_finder",
+      "stage": "opportunities",
+      "rationale": "The only evidence that bears on the outcome is the logged-out walkthrough (ev-012 to ev-015), which shows value is hidden behind registration and the auth pages explain nothing. I grouped those into one broad misunderstanding and split out the specific cases. Terms-page bug and token crash form a separate trust theme. Press and company claims (ev-001 to ev-011) are about company strategy, tokens and funding, not customer needs for a first interaction, so I did not turn them into opportunities.",
+      "alternatives": [
+        "Opportunities from ev-009 (GAIN premium) and ev-005 (AI advisor): not added, because they relate to later steps (premium conversion) or company positioning, and have no customer voice",
+        "A 'wallet/social sign-up' opportunity: rejected because it is a feature request, so I reframed it as the friction of a long email/password form",
+        "Opportunities from ev-003/004 (B2B pivot): rejected because they are internal strategy, not customer needs"
+      ],
+      "uncertainty": "There is no real_customer or public_feedback evidence at all. Every opportunity rests on expert observation from one walkthrough, and opp-003, 004, 005 and 006 each rest on a single piece of evidence, so they are weak hypotheses. The phrasings are written in a customer voice but are not customer quotes. There is no baseline or funnel data, so we don't know where sign-ups drop off. We also haven't seen the post-login experience, which could hold bigger barriers, such as an empty playground or not knowing which agent to try.",
+      "next_action": "Interview recent sign-ups, both those who ran an agent and those who never did, and pull funnel analytics (sign-up to first run). Also walk through the logged-in first-session experience to find post-registration barriers.",
+      "inputs": [
+        "evidence"
+      ],
+      "tools_used": [
+        "add_opportunity"
+      ],
+      "artifacts": [
+        "opp-001",
+        "opp-002",
+        "opp-003",
+        "opp-004",
+        "opp-005",
+        "opp-006"
+      ]
+    },
+    {
+      "id": "dec-006",
+      "owner": "opportunity_prioritizer",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-012",
+        "ev-013",
+        "ev-014",
+        "ev-015"
+      ],
+      "created_at": "2026-10-28T17:57:58.049161Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:57:58.049161Z",
+          "by": "opportunity_prioritizer",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "Ranked the 3 live siblings under out-001: opp-001 first, then opp-003, then opp-002. Nothing is deferred.",
+      "decided_by": "opportunity_prioritizer",
+      "stage": "prioritize",
+      "rationale": "opp-001 is the broadest gap and has the most support: ev-012, ev-013 and ev-014 all show value hidden before sign-up, and that is the first link in the outcome's causal chain. opp-003 is on the sign-up path but has a single source. opp-002 has a concrete bug (ev-015) and press about the token crash (ev-008), but no customer voice on trust and unclear effect on first use.",
+      "alternatives": [
+        "Ranking opp-002 above opp-003: rejected, because the blank terms page is a concrete bug but its effect on activation is speculative.",
+        "Ranking the child opportunities (opp-004, opp-005, opp-006) alongside the siblings: rejected, because they are not siblings and sit under opp-001.",
+        "Deferring opp-002: rejected, because it is cheap to check and may affect every sign-up."
+      ],
+      "uncertainty": "All evidence is expert observation with no customer voice, so none is rated high for evidence quality. There is no baseline or funnel data. The order of opp-003 and opp-002 is a weak call.",
+      "next_action": "Run a customer interview or usability test with first-time visitors from the crypto-native creator segment. Cover what they understand before sign-up, what stops them from registering, and whether sign-up effort or trust is the bigger barrier. Also get funnel data on visits, sign-ups and first interactions.",
+      "inputs": [
+        "opportunities",
+        "evidence"
+      ],
+      "tools_used": [
+        "submit_prioritization"
+      ],
+      "artifacts": [
+        "opp-001",
+        "opp-002",
+        "opp-003"
+      ]
+    },
+    {
+      "id": "dec-007",
+      "owner": "autopilot",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-012",
+        "ev-013",
+        "ev-014"
+      ],
+      "created_at": "2026-10-28T17:57:58.057164Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:57:58.057164Z",
+          "by": "autopilot",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "decision",
+      "what_changed": "selected target opp-001: I can't tell what this product does or what I'd get out of it before I commit to signing up.",
+      "decided_by": "autopilot",
+      "stage": "prioritize",
+      "rationale": "Broadest and best-evidenced: three observations of one gap (gated playground, empty auth page, unexplained incentive), and it sits at the start of the causal chain.",
+      "alternatives": [
+        "opp-002 (#3): There is a real blank terms page and token-crash press, but no customer voice on trust. How much it affects sign-up or first use is unclear.",
+        "opp-003 (#2): Account creation before any value is on the direct path to a first interaction, but it rests on one observation and may overlap with opp-001. Whether it makes people drop off is unknown."
+      ],
+      "uncertainty": "All evidence is expert observation with no customer voice, so none is rated high for evidence quality. There is no baseline or funnel data. The order of opp-003 and opp-002 is a weak call.",
+      "next_action": null,
+      "inputs": [],
+      "tools_used": [],
+      "artifacts": []
+    },
+    {
+      "id": "sol-001",
+      "owner": "solution-generator",
+      "parent_id": "opp-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:58:41.310852Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:58:41.310852Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        },
+        {
+          "at": "2026-10-28T17:59:34.972570Z",
+          "by": "discovery-lead",
+          "from_status": "proposed",
+          "to_status": "in_test",
+          "reason": "shortlisted: Opp-001 is about not understanding the product before sign-up, and the evidence (ev-012, ev-013, ev-014) shows that the auth pages explain nothing, the playground is gated and the points are unexplain",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "in_test",
+      "description": "Public read-only sample gallery: let logged-out visitors open the playground in a preview mode showing 3-5 featured community agents with pre-recorded or cached example runs (inputs and real outputs), plus a 'Sign up to run your own' call to action.",
+      "sol_type": "product",
+      "addresses": "Removes the wall at /playground (ev-012) so visitors see what an agent does and what output looks like before registering.",
+      "mechanism": "Seeing concrete output replaces abstract claims with understanding, so those who sign up know what they want and go to a first run faster.",
+      "implementation": "Build a public route and a read-only agent view; curate examples; cache run outputs; add a CTA. Moderate front-end effort, little backend work since outputs are static.",
+      "main_assumptions": [
+        "Visitors reach the playground link or would click into a gallery",
+        "Cached outputs are convincing as value",
+        "Showing output does not reduce sign-ups for those who would have signed up blindly"
+      ],
+      "drawbacks": "Cached examples can look staged; curation upkeep; does not help users who land directly on auth pages unless linked.",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-002",
+      "owner": "solution-generator",
+      "parent_id": "opp-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:58:41.310852Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:58:41.310852Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        },
+        {
+          "at": "2026-10-28T17:59:34.966571Z",
+          "by": "discovery-lead",
+          "from_status": "proposed",
+          "to_status": "in_test",
+          "reason": "shortlisted: Opp-001 is about not understanding the product before sign-up, and the evidence (ev-012, ev-013, ev-014) shows that the auth pages explain nothing, the playground is gated and the points are unexplain",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "in_test",
+      "description": "Turn the sign-in and sign-up pages into explanatory pages: add a one-line value proposition, a 15-second looped demo of building and running an agent, 3 example use cases, and a plain explanation of the 500 bonus points (what they are and what they buy), with links to docs and the marketing site.",
+      "sol_type": "product",
+      "addresses": "Directly fixes the empty auth pages (ev-013) and unexplained points incentive (ev-014) where direct visitors land.",
+      "mechanism": "Gives visitors the missing context at the moment of decision, so the commit-to-register step is informed and the incentive becomes meaningful.",
+      "implementation": "Copywriting plus a split-layout auth page with a short video or GIF; define the points explanation with the team. Small effort, days.",
+      "main_assumptions": [
+        "Visitors read or watch content beside a form",
+        "The team can state clearly what points buy",
+        "Short copy is enough to explain an AI agent builder to non-technical creators"
+      ],
+      "drawbacks": "Adds clutter to auth; static explanation is weaker than seeing real output; needs upkeep when positioning changes.",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-003",
+      "owner": "solution-generator",
+      "parent_id": "opp-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:58:41.310852Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:58:41.310852Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        },
+        {
+          "at": "2026-10-28T17:59:34.969570Z",
+          "by": "discovery-lead",
+          "from_status": "proposed",
+          "to_status": "in_test",
+          "reason": "shortlisted: Opp-001 is about not understanding the product before sign-up, and the evidence (ev-012, ev-013, ev-014) shows that the auth pages explain nothing, the playground is gated and the points are unexplain",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "in_test",
+      "description": "Guest 'try one agent' mode: before any account, a visitor picks a sample agent (e.g. a portfolio check or token research agent), types one prompt or clicks a suggested prompt, and gets a live answer with limited rate. The account prompt appears after the result to save it or unlock more.",
+      "sol_type": "sequencing",
+      "addresses": "Reverses the order of sign-up and value (ev-012, ev-014), so the user experiences the benefit before committing, and avoids the full form first.",
+      "mechanism": "A first real interaction occurs pre-registration, creating understanding and motivation; sign-up is then a step to keep something wanted.",
+      "implementation": "Anonymous session with a rate limit and abuse protection (captcha, IP caps), an LLM cost budget, a guest-to-account handoff that keeps the chat. Larger effort.",
+      "main_assumptions": [
+        "Anonymous LLM cost is affordable",
+        "Guests who try then convert at an acceptable rate",
+        "The metric can count guest interactions that convert within 7 days"
+      ],
+      "drawbacks": "Abuse and cost exposure; outcome definition (after registering) may need rework; more engineering.",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-004",
+      "owner": "solution-generator",
+      "parent_id": "opp-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:58:41.310852Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:58:41.310852Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "Human-led 'office hours' and walkthrough outreach: run a weekly 20-minute live session and a short narrated video series on community channels (Telegram/X/Discord) showing real agents built and run for crypto tasks, linked via a short URL on the sign-up page and in referral messages; ambassadors get a one-paragraph explainer to use when sharing referral codes.",
+      "sol_type": "education",
+      "addresses": "Gives crypto-native, non-technical creators an explanation of the product and the points offer outside the gated app (ev-013, ev-014), including for those arriving via referral.",
+      "mechanism": "Social proof plus a person explaining it builds understanding before commitment, and referrers pass context along with their codes.",
+      "implementation": "Community team time, screen recording, a landing page or playlist, an ambassador brief. No engineering beyond a link.",
+      "main_assumptions": [
+        "The audience attends or watches content",
+        "Referral traffic is a meaningful share of sign-ups",
+        "Community staff have capacity"
+      ],
+      "drawbacks": "Slow and hard to scale; reaches only already engaged people; hard to attribute.",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-005",
+      "owner": "solution-generator",
+      "parent_id": "opp-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:58:41.310852Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:58:41.310852Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "Weird: an 'agent of the day' public page where a live agent posts real outputs (market summaries, wallet analyses) to a shareable public URL, each labelled 'made by an agent anyone can build; clone it free'. Sign-up starts from a clone button rather than a blank form.",
+      "sol_type": "weird",
+      "addresses": "Makes the product visible outside the gated app, answering what it does and what I get (ev-012; ev-006 notes value happens off-chain and is hard to see from outside).",
+      "mechanism": "Fresh, real, shareable outputs act as both demo and distribution; cloning ties sign-up to a concrete desired result.",
+      "implementation": "Pick or build a showcase agent, schedule runs, publish to a public page and social feed, add a clone-then-sign-up flow. Moderate effort.",
+      "main_assumptions": [
+        "Outputs are interesting and accurate enough to publish",
+        "Visitors find the page",
+        "Cloning is possible in the current product"
+      ],
+      "drawbacks": "Public output errors create reputational and financial-advice risk; ongoing content operation; indirect link to the first-interaction metric.",
+      "duplicate_of": null
+    },
+    {
+      "id": "dec-008",
+      "owner": "solution_generator",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-012",
+        "ev-013",
+        "ev-014",
+        "ev-006"
+      ],
+      "created_at": "2026-10-28T17:59:05.387505Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:05.387505Z",
+          "by": "solution_generator",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "Submitted 5 materially different solutions for opp-001 (sol-001 to sol-005): public sample gallery, explanatory auth pages, guest try-one-agent mode, community walkthrough education, and a public agent-of-the-day page (weird).",
+      "decided_by": "solution_generator",
+      "stage": "solutions",
+      "rationale": "The evidence shows value is gated (ev-012), auth pages explain nothing (ev-013), and points are unexplained (ev-014). I covered different levers: show output without an account, explain in place, reorder value before sign-up, explain through humans and community, and make output public and shareable. One option is non-software (education) and one is weird.",
+      "alternatives": [
+        "Wallet or social sign-up: it targets friction (opp-003), not understanding, so I left it out.",
+        "Fixing the terms page: it targets anxiety (opp-002), not understanding.",
+        "Variations of the gallery, such as video tours or a tooltip tour: too similar to the options already submitted."
+      ],
+      "uncertainty": "There is no customer voice and no baseline data. The evidence comes from one logged-out walkthrough plus press. I don't know how many visitors reach the gated pages, or where they drop off. Cost and abuse risk for guest mode are unknown.",
+      "next_action": "Run the Assumption Mapper on the five solutions, then run quick customer interviews or a landing-page test with crypto-native creators to learn what they understand from the current pages.",
+      "inputs": [
+        "opp-001"
+      ],
+      "tools_used": [
+        "submit_solutions"
+      ],
+      "artifacts": [
+        "sol-001",
+        "sol-002",
+        "sol-003",
+        "sol-004",
+        "sol-005"
+      ]
+    },
+    {
+      "id": "dec-009",
+      "owner": "discovery-lead",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:59:34.974569Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:34.974569Z",
+          "by": "discovery-lead",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "decision",
+      "what_changed": "shortlisted sol-002, sol-003, sol-001",
+      "decided_by": "discovery-lead",
+      "stage": "solutions",
+      "rationale": "Opp-001 is about not understanding the product before sign-up, and the evidence (ev-012, ev-013, ev-014) shows that the auth pages explain nothing, the playground is gated and the points are unexplained. sol-002 is the cheapest and fastest to learn from. It is mostly copy and a short demo clip, and it directly fixes the dead-end pages in ev-013 and ev-014 (including the unexplained 500 points). sol-003 goes furthest: it lets a visitor see real output before making an account, which targets both this opportunity and the outcome of a first agent interaction. It also touches the form friction in opp-003. sol-001 is a lighter, lower-risk way to show real outputs, using cached runs with no live compute or abuse exposure. It tests whether seeing examples is enough, without needing a live guest mode. Together they form a ladder of explain, show and try, and the results will tell us how much interactivity is needed.",
+      "alternatives": [
+        "sol-004: Reaches only people already in community channels, not visitors who land on the auth pages, and it is slow to run and hard to measure against this opportunity.",
+        "sol-005: Creative, but it needs a live agent, ongoing curation and a new page and traffic source. It overlaps with sol-001 on showing real outputs and does not fix the auth pages where the confusion occurs."
+      ],
+      "uncertainty": "The evidence is a single logged-out walkthrough and company or press claims, with no real user voice and no baseline for the outcome. The problem may be less about understanding than about trust (opp-002, the blank terms page and the token crash) or sign-up effort (opp-003), in which case explanation and demos would help less than expected. sol-003 may also be costly or open to abuse (rate limits, compute spend), and sol-001 and sol-003 overlap, so the shortlist may be less varied than it looks. Cheap non-software options like sol-004 may teach us something faster than I've allowed for.",
+      "next_action": null,
+      "inputs": [],
+      "tools_used": [],
+      "artifacts": []
+    },
+    {
+      "id": "asm-001",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [
+        "ev-012"
+      ],
+      "created_at": "2026-10-28T17:59:58.633492Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.634487Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "desirability",
+      "statement": "Logged-out visitors will view pre-recorded example runs and understand what an agent does well enough to want to sign up.",
+      "uncertainty": 4,
+      "damage_if_wrong": 5,
+      "validation_approach": "Show 5-8 target users (crypto-native non-technical) a mock gallery or demo clip and ask them to explain the product and say whether they would sign up; compare against the current sign-in page.",
+      "also_applies_to": [
+        "sol-002",
+        "sol-003"
+      ]
+    },
+    {
+      "id": "asm-002",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [
+        "ev-012"
+      ],
+      "created_at": "2026-10-28T17:59:58.634487Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.634487Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "desirability",
+      "statement": "Static example runs feel credible and relevant to visitors, not staged, and visitors prefer them to trying it themselves.",
+      "uncertainty": 4,
+      "damage_if_wrong": 3,
+      "validation_approach": "Prototype test with 5 users: ask what they believe about the examples and what they would want to try next.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-003",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:59:58.634487Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.634487Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "usability",
+      "statement": "Visitors will find the preview gallery and understand that it is read-only and that 'Sign up to run your own' is the next step.",
+      "uncertainty": 3,
+      "damage_if_wrong": 3,
+      "validation_approach": "Clickable prototype, 5 first-time users, watch for confusion about what they can and cannot do.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-004",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:59:58.634487Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.634487Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "feasibility",
+      "statement": "We can serve cached example runs of 3-5 community agents in a logged-out playground preview without exposing private data or breaking the auth-gated architecture.",
+      "uncertainty": 3,
+      "damage_if_wrong": 4,
+      "validation_approach": "30-minute engineering spike on how the playground gates auth and whether run outputs can be stored and served publicly.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-005",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:59:58.634487Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.634487Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "viability",
+      "statement": "Community agent creators will consent to their agents and outputs being featured publicly, and the examples can be kept fresh at an acceptable curation cost.",
+      "uncertainty": 4,
+      "damage_if_wrong": 3,
+      "validation_approach": "Check the terms and creator rights, then ask 3-5 creators of top agents whether they would opt in.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-006",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-002",
+      "evidence_ids": [
+        "ev-013",
+        "ev-014"
+      ],
+      "created_at": "2026-10-28T17:59:58.634487Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.634487Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "desirability",
+      "statement": "Visitors who land on the sign-in or sign-up pages read the added explanation and demo, and it changes their decision to register.",
+      "uncertainty": 4,
+      "damage_if_wrong": 4,
+      "validation_approach": "Fake-door or A/B test of a copy-only variant on the sign-up page, or a 5-user comprehension test comparing it to the current page.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-007",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-002",
+      "evidence_ids": [
+        "ev-014"
+      ],
+      "created_at": "2026-10-28T17:59:58.634487Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.634487Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "desirability",
+      "statement": "A plain explanation of the 500 bonus points (what they are and what they buy) will make the incentive motivating to crypto-native creators.",
+      "uncertainty": 4,
+      "damage_if_wrong": 3,
+      "validation_approach": "Ask the team what points actually buy. If they buy something real, test 2-3 wording variants with 5 users.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-008",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-002",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:59:58.634487Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.634487Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "usability",
+      "statement": "A 15-second looped demo and 3 use cases communicate the build-and-run flow clearly without overwhelming a simple auth form.",
+      "uncertainty": 3,
+      "damage_if_wrong": 3,
+      "validation_approach": "Five-second test and comprehension questions on a mockup; check the layout on mobile.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-009",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-002",
+      "evidence_ids": [
+        "ev-015"
+      ],
+      "created_at": "2026-10-28T17:59:58.634487Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.634487Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "feasibility",
+      "statement": "We can add content, a demo asset, and links to the auth pages cheaply, and the page works without errors (the terms page is currently blank and a WebSocket fails).",
+      "uncertainty": 2,
+      "damage_if_wrong": 2,
+      "validation_approach": "Ask engineering for effort and confirm who owns the auth pages and the demo recording.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-010",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-002",
+      "evidence_ids": [
+        "ev-008",
+        "ev-009"
+      ],
+      "created_at": "2026-10-28T17:59:58.634487Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.634487Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "viability",
+      "statement": "Explaining points and linking to the marketing site and docs creates no legal or brand exposure for a token-linked project (e.g. implied financial value of points or GAIN).",
+      "uncertainty": 3,
+      "damage_if_wrong": 4,
+      "validation_approach": "Have legal or compliance review the draft copy on points and premium. Work out what points actually represent.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-011",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-003",
+      "evidence_ids": [
+        "ev-012",
+        "ev-014"
+      ],
+      "created_at": "2026-10-28T17:59:58.635486Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.635486Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "desirability",
+      "statement": "Visitors want to try one sample agent as a guest, and a live answer to one prompt is enough to show value and prompt sign-up to save or unlock more.",
+      "uncertainty": 4,
+      "damage_if_wrong": 5,
+      "validation_approach": "Concierge test: with 5 target users, run sample agents live for a visitor's prompt and watch for sign-up intent. Then run a fake-door CTA.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-012",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-003",
+      "evidence_ids": [
+        "ev-008",
+        "ev-015"
+      ],
+      "created_at": "2026-10-28T17:59:58.635486Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.635486Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "desirability",
+      "statement": "Guest answers from sample agents (portfolio check, token research) will be good enough that users trust them and are not disappointed, given the project's trust issues.",
+      "uncertainty": 4,
+      "damage_if_wrong": 4,
+      "validation_approach": "Run 20 sample prompts, have a crypto-savvy reviewer grade accuracy and usefulness, and show the outputs to users.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-013",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-003",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:59:58.635486Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.635486Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "usability",
+      "statement": "Guests can pick an agent and use a suggested prompt without a wallet or portfolio data, and will understand why the account prompt appears after the result.",
+      "uncertainty": 3,
+      "damage_if_wrong": 3,
+      "validation_approach": "Prototype walkthrough with 5 users, noting where they stall on input or on the post-result prompt.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-014",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-003",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T17:59:58.635486Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.635486Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "feasibility",
+      "statement": "We can run live agent calls for unauthenticated users with rate limiting and abuse protection (bots, prompt injection, scraping).",
+      "uncertainty": 4,
+      "damage_if_wrong": 5,
+      "validation_approach": "Engineering spike: can the run endpoint accept anonymous sessions, and can IP or device limits and a hard cost cap be set?",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-015",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-003",
+      "evidence_ids": [
+        "ev-007",
+        "ev-005"
+      ],
+      "created_at": "2026-10-28T17:59:58.635486Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.635486Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "viability",
+      "statement": "The inference cost of guest runs (LLM tokens for people who never sign up) stays affordable at the current traffic scale, and guest answers do not read as financial advice.",
+      "uncertainty": 4,
+      "damage_if_wrong": 4,
+      "validation_approach": "Estimate cost per guest run times projected visitors with a daily budget cap, and ask legal to review the disclaimers.",
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-016",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [
+        "ev-001"
+      ],
+      "created_at": "2026-10-28T17:59:58.635486Z",
+      "history": [
+        {
+          "at": "2026-10-28T17:59:58.635486Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "desirability",
+      "statement": "Seeing the product's value before registering will raise the share of sign-ups who complete an agent interaction within 7 days, rather than just raising sign-ups.",
+      "uncertainty": 4,
+      "damage_if_wrong": 4,
+      "validation_approach": "First find the baseline: measure the current 7-day interaction rate from analytics, then check later cohorts after any test.",
+      "also_applies_to": [
+        "sol-002",
+        "sol-003"
+      ]
+    },
+    {
+      "id": "dec-010",
+      "owner": "assumption_mapper",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:00:12.057240Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:00:12.057240Z",
+          "by": "assumption_mapper",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "I mapped 16 assumptions across sol-001, sol-002 and sol-003, with at least one in each of the four categories for every solution. Two of them apply to all three solutions and are recorded once each.",
+      "decided_by": "assumption_mapper",
+      "stage": "assumptions",
+      "rationale": "I walked a visitor through each solution step by step: land, understand, try or view, then sign up. At each step I asked what would have to be true. The riskiest assumptions are the ones where uncertainty and damage are both high. For sol-003, those are anonymous live runs (abuse, inference cost) and whether one guest answer is enough to prompt sign-up. For sol-001 and sol-002, the high-risk assumption is that seeing content before registering changes behavior. The shared assumption is that pre-registration value increases real 7-day interactions, not just sign-ups. I wrote every statement as a belief. No category was left empty.",
+      "alternatives": [
+        "Leave out the shared outcome-link assumption: rejected because one test can clear it for all three solutions.",
+        "Add assumptions for sol-004 and sol-005: out of scope, because they were not shortlisted."
+      ],
+      "uncertainty": "There is no real customer voice in the evidence. All of it is company claims, press or a logged-out walkthrough by one observer. The 7-day baseline is unknown. I don't know what the 500 points actually buy. I haven't seen the engineering constraints, the inference costs or the legal position. My uncertainty and damage scores are judgment calls.",
+      "next_action": "Before any build, run three cheap tests. (1) Pull the current 7-day interaction baseline. (2) Run a 30-minute engineering spike on anonymous runs and cost caps for sol-003, plus a legal check on the points copy. (3) Run a 5-user concierge or prototype comprehension test comparing the gallery, the explanatory page and the guest try-one-agent mode.",
+      "inputs": [
+        "sol-001",
+        "sol-002",
+        "sol-003"
+      ],
+      "tools_used": [
+        "submit_assumptions"
+      ],
+      "artifacts": [
+        "asm-001",
+        "asm-002",
+        "asm-003",
+        "asm-004",
+        "asm-005",
+        "asm-006",
+        "asm-007",
+        "asm-008",
+        "asm-009",
+        "asm-010",
+        "asm-011",
+        "asm-012",
+        "asm-013",
+        "asm-014",
+        "asm-015",
+        "asm-016"
+      ]
+    },
+    {
+      "id": "exp-001",
+      "owner": "experiment-designer",
+      "parent_id": "asm-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:00:36.643404Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:00:36.643404Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "prototype_usability",
+      "establishes": "Do logged-out visitors who view 3 example agent runs correctly say what an agent does and choose to click 'Sign up to run your own'?",
+      "participants": "8 to 10 crypto-curious, non-technical people who have not used Griffin, recruited from Telegram/X/Discord communities. Unmoderated or 15-minute moderated sessions on a clickable mockup (Figma or static page) with 3 real example runs.",
+      "success_signal": "At least 7 of 10 explain in their own words what the agent did and what they would use it for, with no prompting. At least 5 of 10 click the sign-up CTA when offered the choice of sign up, keep browsing, or leave.",
+      "failure_signal": "Fewer than 5 of 10 describe the agent's job correctly, or fewer than 3 of 10 click the sign-up CTA.",
+      "cost": "low",
+      "limitations": "Mockup, small sample, recruited people are more motivated than real traffic. Clicking a CTA in a test is not registering. Does not show whether sign-ups go on to use an agent (asm-016).",
+      "decision_if_success": "Build sol-001 as a thin version and then test with real traffic. Use the examples that were best understood.",
+      "decision_if_failure": "Drop the static gallery as the lead idea. Check whether the problem is the format (static) or the content, and move toward live interaction (sol-003) or sol-002.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "exp-002",
+      "owner": "experiment-designer",
+      "parent_id": "asm-011",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:00:36.643404Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:00:36.643404Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "fake_door",
+      "establishes": "Do visitors click 'Try an agent now, no account' when offered, and do those who get a hand-made answer to one prompt then choose to sign up to save or unlock more?",
+      "participants": "Real logged-out visitors to the marketing site or auth pages for 2 weeks (target at least 300 unique visitors). Add a 'Try an agent free, no sign-up' button that opens a suggested-prompt box. The first 20 or so submitted prompts get a manual answer from the team within a few minutes, labelled as a sample.",
+      "success_signal": "At least 10% of unique visitors click the button, and at least 40% of those click again by entering or choosing a prompt. Of those who receive an answer, at least 25% click 'Sign up to save'.",
+      "failure_signal": "Under 4% click the button, or under 20% of clickers submit a prompt, or under 10% of answered guests click sign-up.",
+      "cost": "low",
+      "limitations": "The manual answer is better than the product's answer, which inflates the second step. Low traffic may give too few answers. Novelty clicks can overstate demand. Does not test feasibility or cost.",
+      "decision_if_success": "Go ahead with the guest-mode work for sol-003, subject to the abuse and cost checks (asm-014, asm-015).",
+      "decision_if_failure": "Shelve sol-003. Put the effort into sol-001 or sol-002, which cost less.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "exp-003",
+      "owner": "experiment-designer",
+      "parent_id": "asm-014",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:00:36.643404Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:00:36.643404Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "technical_spike",
+      "establishes": "Can we expose a rate-limited, unauthenticated agent endpoint on staging that holds up against scripted abuse, prompt injection and scraping at a known cost per guest run?",
+      "participants": "1 engineer for 2 to 3 days on a staging environment, with a sample agent that has no access to user data. Use scripted traffic: 1,000 requests from rotating IPs, 50 known prompt-injection and data-exfiltration prompts, and a scraping loop. Use a bot challenge such as Turnstile plus per-IP and global caps.",
+      "success_signal": "Per-IP and global caps hold: no more than the set limit of runs gets through. Fewer than 2 of 50 injection prompts reveal system prompt, keys or other users' data. A bot challenge blocks over 95% of the scripted requests. Worst-case spend for a 24-hour attack is under a set cap (e.g. $50). The auth-gated architecture needs no changes beyond a new isolated route.",
+      "failure_signal": "Any data leak, caps can be bypassed with more than 5% of the scripted traffic, or the worst-case daily spend exceeds the cap, or the work needs a rewrite of the auth layer taking over 2 weeks.",
+      "cost": "medium",
+      "limitations": "A simulated attack is weaker than real attackers. The spike covers one sample agent and one provider. Says nothing about whether users want guest mode.",
+      "decision_if_success": "Guest mode is feasible. Proceed only if asm-011 also holds, then plan a hardened build.",
+      "decision_if_failure": "Drop sol-003 or narrow it to cached or pre-recorded runs, which is sol-001.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "exp-004",
+      "owner": "experiment-designer",
+      "parent_id": "asm-006",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:00:36.643404Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:00:36.643404Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "landing_page",
+      "establishes": "Does adding a value proposition, demo and points explanation to the sign-in and sign-up pages raise the share of visitors who finish registering?",
+      "participants": "Real traffic to /auth/sign-up (and sign-in) split 50/50 between current page and variant, for 2 to 3 weeks. First check whether the page analytics exist. The variant is a static text block plus a short looped clip. Aim for at least 500 visitors per arm, or run until that is reached.",
+      "success_signal": "The variant shows at least a 15% relative increase in registration completion (account created per page visitor), and scroll or demo-play events show at least 30% of visitors engaged with the new content.",
+      "failure_signal": "Less than a 5% relative lift in registration completion, or under 10% of visitors engage with the new content.",
+      "cost": "low",
+      "limitations": "Traffic split may be underpowered if volume is low. Many visitors arrive from referrals who already know the product. Completed registration is not an interaction with an agent (see asm-016). The blank terms page and WebSocket error remain confounders unless fixed in both arms.",
+      "decision_if_success": "Ship the variant for everyone and keep refining it. Run the points explanation test (asm-007) on top.",
+      "decision_if_failure": "Do not invest more in auth-page copy. Focus on showing real output (sol-001 or sol-003) before the sign-up step.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "dec-011",
+      "owner": "experiment_designer",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-012",
+        "ev-013",
+        "ev-014",
+        "ev-015"
+      ],
+      "created_at": "2026-10-28T18:00:48.846531Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:00:48.846531Z",
+          "by": "experiment_designer",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "Proposed one cheap test each for asm-001, asm-011, asm-014 and asm-006, ordered by risk: a mockup usability test, a fake-door with manually answered prompts, a staging abuse spike, and an A/B test on the auth pages.",
+      "decided_by": "experiment_designer",
+      "stage": "experiments",
+      "rationale": "Each test uses the cheapest method that can change a decision. Where possible it measures behavior (clicks, prompt submissions, sign-up completion, attack results) and not stated opinion. Thresholds are set before any result. Each test leads to different next steps on success and on failure. asm-011 and asm-014 are linked, since guest mode needs both demand and safety.",
+      "alternatives": [
+        "Interviews alone for asm-001: rejected because they give opinion, not behavior.",
+        "Building the guest mode to test asm-011: rejected as too costly before demand is shown.",
+        "Pure desk research for asm-014: rejected because it can't show whether our own stack holds up.",
+        "Analytics-only look at auth pages for asm-006: rejected because current pages have no variant to compare."
+      ],
+      "uncertainty": "There is no baseline for traffic or conversion, so the thresholds are guesses and sample sizes may be too small. The fake-door's manual answers are better than the product would give. The spend caps are placeholders. No evidence yet comes from real customers, only from walkthroughs and press.",
+      "next_action": "Check what auth-page traffic and analytics exist to size asm-006 and asm-011. Then recruit 8 to 10 people for the asm-001 mockup test.",
+      "inputs": [
+        "asm-001",
+        "asm-011",
+        "asm-014",
+        "asm-006"
+      ],
+      "tools_used": [
+        "submit_experiments"
+      ],
+      "artifacts": [
+        "exp-001",
+        "exp-002",
+        "exp-003",
+        "exp-004"
+      ]
+    },
+    {
+      "id": "exp-005",
+      "owner": "experiment-designer",
+      "parent_id": "asm-012",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:01:23.136909Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:01:23.136909Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "prototype_usability",
+      "establishes": "Would crypto-native, non-technical users trust and find useful the answers a guest-mode sample agent gives (portfolio check, token research), or does the answer read as generic, wrong or untrustworthy?",
+      "participants": "8 crypto-native non-technical users, recruited from community channels (Telegram/X/Discord), including at least 3 who say they know about the token crash. Staff run 2 sample agents on 2 suggested prompts in the existing product and paste the real outputs into a static mock-up. A second reviewer checks the facts in each output against live market data before the sessions.",
+      "success_signal": "At least 6 of 8 rate the answer 4 or more out of 5 for usefulness and trust, and at least 6 of 8 say what they would do next (for example sign up to save, or ask a follow-up). No more than 1 of 8 calls an answer wrong or generic. At least 90% of the factual claims in the outputs check out.",
+      "failure_signal": "Fewer than 4 of 8 rate the answer 4 or more for trust, or 3 or more of 8 call it generic, wrong or 'AI hype'. Or more than 10% of the factual claims in the outputs are wrong.",
+      "cost": "low",
+      "limitations": "A small sample. People are told the outputs come from a guest demo, which may bias their ratings. The mock-up is static, so it does not test latency or answer variance across many prompts. People recruited from community channels are more favourable than cold visitors. Stated trust is not the same as the behaviour measured in exp-002.",
+      "decision_if_success": "Keep the portfolio-check and token-research agents as guest-mode samples and go ahead with the exp-002 fake door.",
+      "decision_if_failure": "Change the sample agents or the prompts, add source citations and a 'not advice' framing, and re-test. If it still fails, drop sol-003 and favour the static gallery (sol-001) or the explanatory pages (sol-002).",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "exp-006",
+      "owner": "experiment-designer",
+      "parent_id": "asm-016",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:01:23.136909Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:01:23.136909Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "data_analysis",
+      "establishes": "Do users who saw the product's value before registering go on to a real agent interaction within 7 days at a higher rate than users who registered cold? This also gives the missing baseline for out-001.",
+      "participants": "Sign-up and event data for the last 90 days. Split sign-ups by pre-registration exposure: arrivals from the docs, the marketing site or ambassador and walkthrough content, against direct or cold arrivals at the auth pages. Also split by referral-code use. Measure the share with a run or chat in the Playground within 7 days of registering.",
+      "success_signal": "The exposed cohort has a 7-day interaction rate at least 1.25 times the cold cohort's, and the gap is still at least 1.15 times after controlling for channel and referral code. Each cohort has at least 300 sign-ups.",
+      "failure_signal": "The exposed cohort's rate is less than 1.10 times the cold cohort's, or the gap disappears after controls. Or the data cannot support the split because attribution is missing for more than 40% of sign-ups.",
+      "cost": "low",
+      "limitations": "Observational data with strong selection bias: people who read the docs first are more motivated anyway. It shows correlation, not that a pre-registration preview causes activation. Attribution data may be poor. It only partly tests the hypothesis; the real test is an A/B test measuring activation, not sign-ups.",
+      "decision_if_success": "Keep activation within 7 days (not sign-ups) as the primary metric for every A/B test of sol-001, sol-002 and sol-003, and prioritise the solutions that show real output before registration.",
+      "decision_if_failure": "Do not expect a preview to lift activation. Move effort to post-registration onboarding (first-run prompt, templates) and treat the pre-registration solutions as sign-up lifts only.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "exp-007",
+      "owner": "experiment-designer",
+      "parent_id": "asm-015",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:01:23.136909Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:01:23.136909Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "data_analysis",
+      "establishes": "What is the real inference cost per guest run, what is the projected daily and monthly cost at current traffic, and do guest outputs avoid reading as financial advice?",
+      "participants": "Existing token and cost logs for the two candidate sample agents (about 50 recent runs each). Current daily visitor counts to the auth and playground pages. Assumed guest uptake of 4% (the exp-002 failure floor), 10% (its success threshold) and 25%. A staff member or counsel reviews 20 sample outputs against a short advice checklist (buy or sell directives, return promises, missing disclaimer).",
+      "success_signal": "Median cost per guest run is under $0.03. Projected spend at 10% uptake is under the monthly cap set before the analysis (suggested $300). Cost per guest who signs up, assuming 25% of answered guests sign up, is under $0.50. At least 18 of 20 outputs pass the advice checklist or can be fixed with a standard disclaimer.",
+      "failure_signal": "Median cost per run is over $0.10, or projected spend at 10% uptake exceeds the cap, or cost per signed-up guest is over $1.00. Or more than 4 of 20 outputs contain buy or sell directives or return promises that a disclaimer cannot fix.",
+      "cost": "low",
+      "limitations": "Costs for logged-in runs may differ from guest runs. Traffic and uptake are projected, and bots (see exp-003) could inflate real cost. This is not a legal opinion; a checklist review does not replace counsel. Output style varies by prompt.",
+      "decision_if_success": "Go ahead with guest-mode with a daily spend cap and a standard disclaimer.",
+      "decision_if_failure": "Cut cost with a cheaper model, cached answers, shorter outputs or a lower rate limit. If still over the cap, fall back to cached example runs (sol-001). If outputs read as advice, rewrite the agent prompts and re-review before any live exposure.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "exp-008",
+      "owner": "experiment-designer",
+      "parent_id": "asm-002",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:01:23.136909Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:01:23.137907Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "prototype_usability",
+      "establishes": "Do visitors see static example runs as real and relevant rather than staged, and do they feel they must try it themselves before they believe it?",
+      "participants": "8 first-time visitors from the same crypto-native, non-technical segment (not the exp-001 participants), recruited from community channels. Each sees one real cached run with the input, output and timestamp visible, and is asked to think aloud. Then each chooses between 'watch another example' and 'sign up to try your own'.",
+      "success_signal": "At least 6 of 8 say the example looks like a real run, without being prompted about staging. At least 5 of 8 say it is relevant to something they would do. No more than 3 of 8 say they would need to try it themselves before believing it.",
+      "failure_signal": "4 or more of 8 call the example staged, cherry-picked or fake. Or 5 or more of 8 say they would not believe it without running it themselves.",
+      "cost": "low",
+      "limitations": "A small sample. The word 'real' may be influenced by the interviewer's framing, so use neutral wording. It does not show whether credibility changes sign-up (exp-001 and exp-004 test that). Only one run is shown, so credibility of a full gallery is untested. Community-recruited participants may be less sceptical than cold visitors.",
+      "decision_if_success": "Go ahead with the static gallery (sol-001) as a lower-cost option next to the live guest mode.",
+      "decision_if_failure": "Drop static-only examples. Favour live guest mode (sol-003) or add proof of authenticity to examples (live re-run button, wallet-linked or timestamped runs) and re-test.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "dec-012",
+      "owner": "experiment_designer",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-012",
+        "ev-013",
+        "ev-014",
+        "ev-008",
+        "ev-015",
+        "ev-007"
+      ],
+      "created_at": "2026-10-28T18:01:36.602648Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:01:36.602648Z",
+          "by": "experiment_designer",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "Proposed one low-cost test each for asm-012, asm-016, asm-015 and asm-002, in that order. Two are usability sessions (trust in guest answers, credibility of static runs) and two use existing data (activation uplift, inference cost and advice risk). None has been run.",
+      "decided_by": "experiment_designer",
+      "stage": "experiments",
+      "rationale": "Risk scores of 16, 16, 16 and 12 set the order, with ties broken by how much they could change the choice between solutions. asm-012 comes first because it decides whether sol-003 is viable at all. asm-016 checks the premise behind all three solutions: that activation rises, not just sign-ups. It also gives the missing baseline for out-001. asm-015 uses logs we already have to put a cost on guest runs. asm-002 separates static examples (sol-001) from live ones (sol-003). Each test has different decisions for success and failure, and thresholds are set before the test.",
+      "alternatives": [
+        "Fake-door for asm-012: would measure clicks, not trust in the answer, and exp-002 already covers clicks.",
+        "A/B test for asm-016: it is the right causal test, but it needs a build, so a cohort analysis comes first.",
+        "Interviews alone for asm-002: they give opinion only, so I added a choice task.",
+        "Technical spike for asm-015: exp-003 already covers abuse, and cost can be estimated from logs."
+      ],
+      "uncertainty": "The asm-016 data may lack attribution, and selection bias makes it weak evidence of cause. The recruitment channel for the sessions skews towards fans. Sample sizes are small, with 8 per session test. The cost cap and traffic numbers are not in the tree, so the thresholds ($0.03 per run, $300 per month) are suggestions to confirm. The advice-risk check is not a legal opinion. There is no real customer voice yet (dec-001).",
+      "next_action": "Run the asm-016 data analysis first, since it is cheapest and gives the out-001 baseline. At the same time, recruit 16 crypto-native participants for the asm-012 and asm-002 sessions, then run the asm-015 cost analysis before exp-002 starts.",
+      "inputs": [
+        "asm-012",
+        "asm-016",
+        "asm-015",
+        "asm-002"
+      ],
+      "tools_used": [
+        "submit_experiments"
+      ],
+      "artifacts": [
+        "exp-005",
+        "exp-006",
+        "exp-007",
+        "exp-008"
+      ]
+    },
+    {
+      "id": "exp-009",
+      "owner": "experiment-designer",
+      "parent_id": "asm-007",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:02:04.917763Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:02:04.917763Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "prototype_usability",
+      "establishes": "Once the 500 bonus points are plainly explained, do crypto-native non-technical creators understand what they buy and treat them as a real reason to register, compared with the current unexplained wording?",
+      "participants": "10 crypto-native, non-technical creators recruited from community channels (Telegram/X/Discord). Each sees the current sign-up page (control) and then a mockup with a plain points explanation, in a 15-minute remote session. Alternate which page comes first (5 and 5).",
+      "success_signal": "At least 7 of 10 correctly say what points are and what they buy after reading the explanation, with no prompting. At least 6 of 10 rate the bonus 4 or more out of 5 as a reason to register, and this is at least 2 more participants than rated the control that high. At least 4 of 10 choose to enter the referral code when asked to complete the form.",
+      "failure_signal": "Fewer than 5 of 10 correctly state what points buy. Or fewer than 4 of 10 rate the explained bonus 4 or more, or the explained version rates no higher than the control for 2 or more participants. Or 5 or more of 10 say points are worthless or look like a token gimmick.",
+      "cost": "low",
+      "limitations": "Small sample. Stated motivation is not behavior. Recruiting from community channels skews toward the engaged. Showing both pages in one session creates order and demand effects. The real points value must be settled before the copy is written, or this tests invented copy. It does not measure registration lift, which exp-004 does.",
+      "decision_if_success": "Keep the points explanation in the sol-002 variant and use the tested wording in the exp-004 A/B test.",
+      "decision_if_failure": "Drop points as the lead incentive. Put the demo and use cases first, and test a different incentive (for example a free first agent run) or leave points out of the copy.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "exp-010",
+      "owner": "experiment-designer",
+      "parent_id": "asm-004",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:02:04.917763Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:02:04.917763Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "technical_spike",
+      "establishes": "Can we serve cached example runs of 3-5 community agents on a logged-out route with no private data exposed and no change to the auth-gated architecture?",
+      "participants": "One engineer for up to 3 days. Data: the stored runs of 5 candidate community agents (about 3 runs each, 15 in total), plus a staging environment.",
+      "success_signal": "All 15 candidate runs pass a manual and scripted scan with zero private fields (wallet addresses, API keys, user ids, emails, private prompts or knowledge files). A staging route serves the cached snapshots to a logged-out browser with no call to authenticated endpoints. The auth layer needs no changes beyond one new isolated route. The work is estimated at 2 weeks or less for production.",
+      "failure_signal": "Any private field is found in more than 3 of 15 runs and cannot be removed by an automated redaction step. Or the preview needs the live authenticated API or changes to the auth layer. Or the production estimate is over 2 weeks.",
+      "cost": "low",
+      "limitations": "Staging only. Five agents may not represent the 15,000 community agents. It cannot show whether stored run data is complete or kept long enough. It says nothing about creator consent (asm-005) or about live guest runs (exp-003).",
+      "decision_if_success": "Go ahead with the sol-001 gallery as a build candidate, using the redaction script and the isolated route.",
+      "decision_if_failure": "Switch to hand-made or team-owned example agents with synthetic inputs (no community data) for the gallery, or fall back to sol-002 alone.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "exp-011",
+      "owner": "experiment-designer",
+      "parent_id": "asm-005",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:02:04.917763Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:02:04.917763Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "concierge",
+      "establishes": "Will creators of popular community agents agree to have their agent and its outputs featured publicly, and how much staff time does one refresh take?",
+      "participants": "20 creators of the most-used community agents, contacted by DM or email with a plain request to feature one example run. The curator logs minutes per creator and per refresh.",
+      "success_signal": "At least 8 of 20 give explicit consent within 7 days, and at least 12 of 20 reply at all. Median curation time is 15 minutes or less per agent per refresh. At least 4 agents are usable for the gallery.",
+      "failure_signal": "Fewer than 4 of 20 consent within 7 days, or fewer than 3 usable agents result. Or median curation time is over 30 minutes per agent per refresh. Or 3 or more creators object to public use of their outputs.",
+      "cost": "low",
+      "limitations": "Creators asked cold may ignore the message, which understates consent. Consent to a request is not the same as consent in the terms of service. The most active creators are not typical. Staleness over months cannot be seen in a 7-day test.",
+      "decision_if_success": "Build the gallery on opt-in creator agents. Start a simple opt-in flow and a monthly refresh routine.",
+      "decision_if_failure": "Use team-built example agents instead of community agents. Or offer creators an incentive (credit, featured badge) and run a second round before any build.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "exp-012",
+      "owner": "experiment-designer",
+      "parent_id": "asm-010",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:02:04.917763Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:02:04.917763Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "desk_research",
+      "establishes": "Does the draft copy explaining the 500 points, with links to the marketing site and docs, create legal or brand exposure for a token-linked project (for example implied value of points or GAIN, or securities or promotion rules)?",
+      "participants": "The draft sign-in and sign-up copy plus the linked marketing and docs pages. Reviewers: the project's crypto counsel (or external counsel) and the brand owner. Comparison of how 5 similar token-linked products word points and rewards.",
+      "success_signal": "Counsel clears the copy with wording edits only, within 5 working days. No claim of monetary value, conversion to GAIN or future airdrop is needed to explain points. The linked pages contain no claims counsel flags (for example the 'AI hedge fund' line from ev-005). The brand owner approves.",
+      "failure_signal": "Counsel says that explaining points requires a statement about their value, or about a link to GAIN, that creates a securities, promotion or jurisdictional issue. Or the linked marketing or docs pages need rewriting before they can be linked. Or counsel cannot answer within 10 working days.",
+      "cost": "low",
+      "limitations": "Legal opinion is not a regulator's position and depends on jurisdiction. It reviews draft copy, and the wording may change later. The comparison set is small. The unreadable terms page (ev-015) is a separate issue that may need fixing first.",
+      "decision_if_success": "Use the cleared wording in the sol-002 variant and in the asm-007 and exp-004 tests.",
+      "decision_if_failure": "Publish only a neutral one-line description of points, with no value claims, drop links to unreviewed pages, and fix the terms page before shipping any auth-page change.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "dec-013",
+      "owner": "experiment_designer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:02:15.617440Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:02:15.617440Z",
+          "by": "experiment_designer",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "Proposed one low-cost test each for asm-007 (usability session), asm-004 (technical spike), asm-005 (creator outreach concierge) and asm-010 (legal desk review). None has been run.",
+      "decided_by": "experiment_designer",
+      "stage": "experiments",
+      "rationale": "All four assumptions have risk 12, so I ordered them by utility, then by how much a failure would change the plan. asm-007 comes first because a failure removes the main incentive in sol-002. asm-004 and asm-005 decide whether sol-001 can be built with community agents. asm-010 can block any copy change. Each test is cheap and has different next steps for pass and fail. Where possible they use behavior: a consent reply, a data scan, a form choice.",
+      "alternatives": [
+        "A/B landing page for asm-007: rejected because exp-004 already tests the whole variant and cannot isolate points.",
+        "Survey creators about consent for asm-005: rejected because stated willingness is weaker than actual replies to a real request.",
+        "Full build of the cached route for asm-004: rejected as too costly for the question.",
+        "Skip legal review and rely on the comparison of similar projects for asm-010: rejected because only counsel can change the decision."
+      ],
+      "uncertainty": "Thresholds (for example 8 of 20 consent, 7 of 10 understanding) are judgment calls with no baseline data. Sample sizes are small. asm-007 depends on what points really are, which we do not know. asm-010 needs access to counsel, which may not be available quickly. Creator consent may differ from consent in the terms of service.",
+      "next_action": "Ask the project team what the 500 points actually are and what they buy, and get counsel's view, before writing the copy for the asm-007 session. Then run the asm-004 spike and the asm-005 outreach in parallel.",
+      "inputs": [
+        "asm-007",
+        "asm-004",
+        "asm-005",
+        "asm-010"
+      ],
+      "tools_used": [
+        "submit_experiments"
+      ],
+      "artifacts": [
+        "exp-009",
+        "exp-010",
+        "exp-011",
+        "exp-012"
+      ]
+    },
+    {
+      "id": "exp-013",
+      "owner": "experiment-designer",
+      "parent_id": "asm-003",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:02:33.158947Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:02:33.158947Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "prototype_usability",
+      "establishes": "When a logged-out visitor follows the playground link, do they find the preview gallery, understand it is read-only, and identify 'Sign up to run your own' as the way to run an agent themselves?",
+      "participants": "10 crypto-curious, non-technical people who have not used Griffin (recruited from community channels or a panel). Unmoderated or lightly moderated click-through of a Figma mockup of the logged-out playground preview. The task is 'find out what this product can do for a token research task'. Do not mention a gallery, read-only or sign-up.",
+      "success_signal": "At least 8 of 10 reach and open an example run without help within 30 seconds. At least 8 of 10 correctly say they cannot edit or run it live, when asked after viewing. At least 7 of 10 name or click the sign-up CTA when asked how they would run it on their own input. No more than 2 of 10 try to type into the read-only view.",
+      "failure_signal": "Fewer than 6 of 10 open an example run unaided. Or 4 or more of 10 think the examples are live or editable, or try to type into them. Or fewer than 5 of 10 identify the sign-up CTA as the next step.",
+      "cost": "low",
+      "limitations": "Mockup, not the real page. Small sample, so it finds large layout and wording problems only. Task wording may cue behavior. It does not test whether visitors want to sign up (exp-001) or find credibility (exp-008). The recruited sample may not match real traffic.",
+      "decision_if_success": "Keep the current layout and CTA wording in the sol-001 build spec. Move on to the gallery content and feasibility tests.",
+      "decision_if_failure": "Redesign the entry point and read-only cues (a 'Example run' label, a disabled input with an explanation, a persistent CTA). Re-test with 5 new participants before building.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "exp-014",
+      "owner": "experiment-designer",
+      "parent_id": "asm-008",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:02:33.158947Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:02:33.158947Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "prototype_usability",
+      "establishes": "Does a sign-up page with a 15-second looped demo and 3 use cases let visitors describe the build-and-run flow, without making the registration form harder to finish than the current plain page?",
+      "participants": "12 crypto-native, non-technical people who have not used Griffin, split randomly into 6 seeing the mock variant (value line, looped demo, 3 use cases, form) and 6 seeing the current plain form as control. Mockup with a real looping demo clip. Task: 'You were sent this link. Decide whether to register, and do it if you want to.' After that, ask them to explain what the product does and what steps they would take.",
+      "success_signal": "At least 5 of 6 variant participants correctly describe the build-then-run flow in their own words. At least 5 of 6 name one relevant use case. At least 5 of 6 reach the form and start filling it in. Form completion time is no more than 20% above control. No more than 1 of 6 say the page is cluttered or distracting.",
+      "failure_signal": "Fewer than 3 of 6 variant participants describe the flow correctly. Or 3 or more of 6 say the page is cluttered, or miss the form. Or fewer variant participants start the form than control participants by 2 or more. Or form completion time is more than 40% above control.",
+      "cost": "low",
+      "limitations": "Only 6 per arm, so it shows direction, not statistically sound differences. Mockup and recruited participants, so no real traffic intent or mobile or slow-connection data. Looping demo comprehension may be inflated by lab attention. Real effect on registration is tested in exp-004.",
+      "decision_if_success": "Go ahead with the demo and 3 use cases in the sol-002 build. Run the exp-004 A/B test on live traffic.",
+      "decision_if_failure": "Cut the content down (a static screenshot, or one use case, or move the demo below the form or behind a 'See how it works' link). Re-test the simpler variant before the A/B test.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "dec-014",
+      "owner": "experiment_designer",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-012",
+        "ev-013",
+        "ev-014"
+      ],
+      "created_at": "2026-10-28T18:02:44.472654Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:02:44.472654Z",
+          "by": "experiment_designer",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "Proposed one low-cost mockup usability test each for asm-003 (finding the gallery and understanding it is read-only) and asm-008 (whether the demo and use cases explain the flow without hurting the form). None has been run.",
+      "decided_by": "experiment_designer",
+      "stage": "experiments",
+      "rationale": "Both assumptions are usability risks (risk 9, tied), so a mockup test is the cheapest method that could change a decision. I put asm-003 first because the whole of sol-001 depends on the gallery being found and read correctly. Each test uses observed behavior (clicks, attempts to type, form completion time) alongside comprehension. asm-008 has a control arm so that overwhelm can be measured, not just asked about. I kept each test separate from exp-001, exp-008 and exp-004, which cover desirability, credibility and live conversion.",
+      "alternatives": [
+        "Live A/B test for asm-008: exp-004 already does this, and it costs more and needs engineering first.",
+        "Customer interviews only: they give opinions, not observed behavior.",
+        "Fold both into exp-001: the tests would be confounded, and exp-001 focuses on understanding and desire to sign up.",
+        "Build the gallery and measure it: far too expensive for a usability question."
+      ],
+      "uncertainty": "Samples are small (10 and 12), so they catch only large problems. Mockups and recruited participants may not match real visitors. Success thresholds are judgment calls, not set from a baseline. The asm-003 and asm-008 ordering is a tie-break, since both have the same risk score.",
+      "next_action": "Build the Figma mockups and recruit about 22 participants from crypto communities. Run asm-003 first, and run exp-001 in the same sessions if possible to save recruiting cost.",
+      "inputs": [
+        "asm-003",
+        "asm-008"
+      ],
+      "tools_used": [
+        "submit_experiments"
+      ],
+      "artifacts": [
+        "exp-013",
+        "exp-014"
+      ]
+    },
+    {
+      "id": "exp-015",
+      "owner": "experiment-designer",
+      "parent_id": "asm-013",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:03:00.049747Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:03:00.049747Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "prototype_usability",
+      "establishes": "Can a logged-out crypto-native, non-technical user pick a sample agent, run a suggested prompt with no wallet or portfolio data, and explain why the account prompt appears after the result?",
+      "participants": "8 crypto-native, non-technical people, recruited from community channels (Telegram/X/Discord) and not existing Griffin users. Moderated 15-minute sessions on a clickable prototype with canned answers. Task: 'find out what this agent can tell you'. No hints.",
+      "success_signal": "At least 6 of 8 pick an agent and run a suggested prompt unaided within 60 seconds. No more than 1 of 8 stalls or asks for a wallet or portfolio. At least 6 of 8 explain the account prompt correctly (to save or unlock more), and no more than 1 of 8 thinks the answer was lost or that they were tricked.",
+      "failure_signal": "Fewer than 4 of 8 complete a run unaided within 60 seconds. Or 3 or more of 8 say they expected to connect a wallet or enter data first. Or 3 or more of 8 read the post-result account prompt as a paywall, a trick or a data grab.",
+      "cost": "low",
+      "limitations": "Small sample. A prototype with canned answers, so it cannot show real answer quality (exp-005 covers that) or real click-through (exp-002 covers that). Recruits from community channels skew engaged. Moderated sessions can inflate completion.",
+      "decision_if_success": "Keep the guest-mode flow as designed (suggested prompts, account prompt after the result) and move to the build spike and fake-door tests.",
+      "decision_if_failure": "Redesign the entry. Offer pre-filled sample data or a sample wallet, add a one-line explanation before the account prompt, then retest with 5 new participants before investing in the build.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "exp-016",
+      "owner": "experiment-designer",
+      "parent_id": "asm-009",
+      "evidence_ids": [],
+      "created_at": "2026-10-28T18:03:00.049747Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:03:00.049747Z",
+          "by": "experiment-designer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "experiment",
+      "status": "proposed",
+      "method": "technical_spike",
+      "establishes": "Can we add copy, a looped demo asset and links to the sign-in and sign-up pages in a few days, with no console or runtime errors, including fixing or isolating the blank terms page and the failed WebSocket?",
+      "participants": "One front-end engineer, half a day to one day, on a staging copy of /en/auth/sign-in, /sign-up and /terms-and-conditions. Test in Chrome, Safari and mobile Chrome. The demo is a placeholder looped file under 1 MB (muted MP4 or WebP).",
+      "success_signal": "The root cause of the blank terms page and the WebSocket failure is found. The terms page renders content on staging, and the WebSocket error is fixed or shown to be unrelated to the auth pages. The new content, demo and links render with zero console errors in all 3 browsers. The demo adds no more than 200 ms to load time on throttled 4G. The estimate for production is 3 engineer-days or less.",
+      "failure_signal": "The terms page cannot render without backend or CMS work, or the terms text doesn't exist. Or the WebSocket error breaks the auth pages. Or any new element causes errors in 2 or more browsers. Or the estimate is over 5 engineer-days.",
+      "cost": "low",
+      "limitations": "Staging only, so it does not cover production config, the real demo asset, or legal approval of the terms text (asm-010). It says nothing about whether visitors respond to the content (asm-006).",
+      "decision_if_success": "Treat the auth-page build as cheap and ship the variant for the A/B test (exp-004), with the terms fix included.",
+      "decision_if_failure": "Fix the terms page and WebSocket as a separate prerequisite ticket first. Until then, put the explanation on a separate static page linked from the auth pages, or pick another solution.",
+      "result": null,
+      "result_kind": null
+    },
+    {
+      "id": "dec-015",
+      "owner": "experiment_designer",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-012",
+        "ev-013",
+        "ev-014",
+        "ev-015"
+      ],
+      "created_at": "2026-10-28T18:03:12.380315Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:03:12.380315Z",
+          "by": "experiment_designer",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "Proposed one low-cost test each: a moderated prototype usability test for asm-013 (guest picks agent, runs suggested prompt, understands post-result account prompt) and a one-day technical spike for asm-009 (auth-page content, demo, links, terms page and WebSocket errors). None has been run.",
+      "decided_by": "experiment_designer",
+      "stage": "experiments",
+      "rationale": "asm-013 ranks first (risk 9, vs 4 for asm-009). A prototype with canned answers is the cheapest way to see whether guests stall without wallet data, and it does not overlap exp-002 (demand) or exp-005 (answer trust). asm-009 is a feasibility question, so a short spike on staging answers it faster than any user research. Each test has different follow-ups for success and failure.",
+      "alternatives": [
+        "asm-013 via fake_door: rejected because it measures clicks, not comprehension, and exp-002 already covers that.",
+        "asm-013 via customer_interview: rejected because it records opinion, not task behavior.",
+        "asm-009 via desk_research only: rejected because the blank terms page and WebSocket error need a look at the code and runtime.",
+        "asm-009 as a full build: rejected because it is too expensive for a risk-4 assumption."
+      ],
+      "uncertainty": "The thresholds (6 of 8, 3 engineer-days) are judgment calls, not drawn from a baseline. 8 participants is small and community-sourced. The spike depends on access to the auth-page code, which I have not seen. The terms text may not exist, which would add a legal dependency outside the spike.",
+      "next_action": "Run the asm-009 spike in parallel, since it is under a day and unblocks exp-004. Then run the asm-013 usability sessions, reusing the prototype from exp-001 and exp-005 recruitment where possible.",
+      "inputs": [
+        "asm-013",
+        "asm-009"
+      ],
+      "tools_used": [
+        "submit_experiments"
+      ],
+      "artifacts": [
+        "exp-015",
+        "exp-016"
+      ]
+    },
+    {
+      "id": "dec-016",
+      "owner": "tree_steward",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-012",
+        "ev-013",
+        "ev-014",
+        "ev-015",
+        "ev-002",
+        "ev-004",
+        "ev-005"
+      ],
+      "created_at": "2026-10-28T18:03:44.325442Z",
+      "history": [
+        {
+          "at": "2026-10-28T18:03:44.326369Z",
+          "by": "tree_steward",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created",
+          "previous": null
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "kind": "step",
+      "what_changed": "I flagged 7 nodes (opp-001, opp-002, opp-004, opp-006, sol-003, out-001, and the rank of opp-003). I recorded 2 evidence conflicts and 1 revisit recommendation. I proposed no kills, because nothing has been tested yet.",
+      "decided_by": "tree_steward",
+      "stage": "learn",
+      "rationale": "The whole tree rests on one analyst's logged-out walkthrough (ev-012 to ev-015) and company or press claims. It has no customer voice. Opportunity quotes are written in first person as if customers said them. Three solutions are marked in_test, but all 16 experiments are only proposed. The outcome's causal chain states beliefs as facts. ev-002 (the \"start in minutes\" claim) conflicts with ev-014 (a four-field form before any value). The company's B2B focus (ev-004) may compete with a retail-activation outcome.",
+      "alternatives": [
+        "Propose killing sol-004 and sol-005: rejected, because they are unshortlisted and there is no evidence against them.",
+        "Propose killing opp-004 and opp-006: rejected, because merging them into opp-001 is a lighter and more reversible step.",
+        "Flag the highest-risk assumptions on sol-001 and sol-002 individually: rejected, because the code checks and the experiments already cover them."
+      ],
+      "uncertainty": "There is no baseline and no funnel data, so I don't know where users drop off. I did not check whether the walkthrough represents real traffic. The B2B conflict is inferred from company statements and could be minor. The flagged rewrites depend on judgement about the evidence's strength.",
+      "next_action": "Run a funnel and baseline analysis (exp-006, or a plain query) to see where drop-off happens. In parallel, interview 5 to 8 real recent sign-ups or bouncers. Then run the cheap tests first: the fake door (exp-002), the abuse spike (exp-003), and the terms-page fix (exp-016).",
+      "inputs": [
+        "tree",
+        "code checks"
+      ],
+      "tools_used": [
+        "flag_node",
+        "flag_conflict",
+        "recommend_revisit"
+      ],
+      "artifacts": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "product_name": "Pipeline",
+  "description": "A web app for people managing a job search: log applications, track stages, set reminders. Launched 18 months ago in Germany and the UK.",
+  "business_model": "Freemium. Free: up to 25 tracked applications. Pro: 8 EUR/month for unlimited applications, reminders and CSV export.",
+  "segments": [
+    "career switchers",
+    "laid-off experienced professionals",
+    "international graduates on visa deadlines"
+  ],
+  "objectives": [
+    "Grow paid subscribers 30% by the end of Q1 2027",
+    "Stop the decline in week-4 retention"
+  ],
+  "constraints": [
+    "3 engineers and 1 designer",
+    "No official LinkedIn API access",
+    "EU users: GDPR applies to anything that reads email",
+    "Nothing that takes more than one quarter to build"
+  ],
+  "known_metrics": [
+    "4,000 signups in the last 6 months",
+    "9% of signups convert to Pro",
+    "22% of signups still update their pipeline in week 4 (down from 31% a year ago)",
+    "Median user tracks 11 applications before going inactive"
+  ],
+  "challenge": "Retention is declining, and the CEO wants a Chrome extension 'to grow paid subscribers'. Improve customer retention.",
+  "learning_objectives": [
+    "Turn a feature request into a measurable product outcome",
+    "Interview for past behavior instead of opinions",
+    "Separate what customers say from what they do",
+    "Test the riskiest assumption cheaply before building"
+  ]
+}

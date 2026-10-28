@@ -1,0 +1,509 @@
+{
+  "personas": [
+    {
+      "id": "dana",
+      "name": "Dana",
+      "segment": "career switchers",
+      "background": "Former secondary-school teacher, 5 months into a switch to UX research. Applies to about 8 roles a week. Lives in Leipzig.",
+      "goals": [
+        "Land a first UX research role before her savings run out in spring",
+        "Stop feeling that the job search runs her week"
+      ],
+      "past_experiences": [
+        "Missed a recruiter email from Lumen Health for nine days because it landed in the promotions tab; the interview slots were gone when she replied",
+        "Kept a spreadsheet for three weeks, then stopped updating it",
+        "Tried Huntr for a few days and gave up because every job had to be pasted in by hand",
+        "Got four automated rejections last week and rewrote her CV twice this month"
+      ],
+      "behaviors": [
+        "Plans the week on Sunday evenings",
+        "Checks email about five times a day",
+        "Forwards every recruiter email to a separate address"
+      ],
+      "motivations": [
+        "Proving the career switch was the right call",
+        "Feeling in control of the week"
+      ],
+      "frustrations": [
+        "Admin on top of admin",
+        "Rejections with no explanation",
+        "Not knowing whether a follow-up looks desperate"
+      ],
+      "constraints": [
+        "Savings last until about April",
+        "No UX network yet"
+      ],
+      "hidden_information": [
+        "Her real fear is having to go back to teaching, which she has told nobody except her partner",
+        "She pays 40 EUR a month for LinkedIn Premium and resents it, so she is wary of another subscription",
+        "Her partner job-searched last year with a whiteboard on the kitchen wall, which worked for him",
+        "She has never actually sent a follow-up on her own; the two she sent were drafted by a friend"
+      ],
+      "contradictions": [
+        "Says 'most people would pay' for automatic logging, but quit Huntr's free tier within days",
+        "Checks email five times a day, yet still missed the most important email of the month"
+      ],
+      "speaking_style": "warm, a bit self-deprecating, gives vivid detail when asked about a specific moment"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus",
+      "segment": "laid-off experienced professionals",
+      "background": "Backend engineer with 11 years of experience, laid off in August. Applies to about 20 roles a week, mostly through referrals. Lives in Munich with his wife and a toddler.",
+      "goals": [
+        "A senior role at a similar salary before severance ends",
+        "Keep the search to mornings so afternoons stay for family"
+      ],
+      "past_experiences": [
+        "Missed two interview invitations last month: a calendar link he thought he had booked, and an email he saw after the slot had passed",
+        "Lost track of at least four referrals: never knew if they went in or who the recruiter was",
+        "Tried a tracker app in September and stopped after the second evening of typing roles in by hand",
+        "Adds up sent applications and replies every Friday; mostly silence"
+      ],
+      "behaviors": [
+        "One hour every morning on LinkedIn and two Slack communities",
+        "Uses sent mail and a notes file as his system"
+      ],
+      "motivations": [
+        "Providing for his family",
+        "Not looking disorganised to former colleagues"
+      ],
+      "frustrations": [
+        "Data entry on top of the search itself",
+        "Silence from companies",
+        "Having to chase friends about referrals"
+      ],
+      "constraints": [
+        "Severance pay ends in January",
+        "Mornings only"
+      ],
+      "hidden_information": [
+        "About 80% of his interviews come from referrals by former colleagues, not from applications",
+        "He is embarrassed about the missed interviews and hasn't told his wife",
+        "He keeps salary expectations per company in his notes file and once quoted the wrong number on a call",
+        "He would pay for anything that saves time, but only if it needs zero setup"
+      ],
+      "contradictions": [
+        "Opens with 'I don't really need a tracker', then describes missing two interviews and losing four referrals",
+        "Says everyone would use a referral tracker, but abandoned the last tracker in two evenings"
+      ],
+      "speaking_style": "brisk, matter-of-fact, plays problems down at first and opens up when asked for specifics"
+    },
+    {
+      "id": "priya",
+      "name": "Priya",
+      "segment": "international graduates on visa deadlines",
+      "background": "MSc data science graduate in Berlin on a job-seeker visa that ends in five months. Applies to entry-level analyst roles.",
+      "goals": [
+        "A contract before the visa ends",
+        "Focus her energy on companies that are actually moving"
+      ],
+      "past_experiences": [
+        "A recruiter called about a logistics team role she did not remember applying to; she answered generically and never heard back",
+        "Applied to six roles last night and logged only four in her Notion template",
+        "Got one useful piece of feedback in three months: her CV was 'too academic'"
+      ],
+      "behaviors": [
+        "Applies most evenings until late",
+        "Saves roles over the weekend, applies during the week",
+        "Counts interviews to report to her parents every Sunday"
+      ],
+      "motivations": [
+        "Staying in Germany",
+        "Making her parents proud"
+      ],
+      "frustrations": [
+        "Not knowing which applications are alive or dead",
+        "Not knowing what to write in a follow-up",
+        "Silence and no feedback"
+      ],
+      "constraints": [
+        "Visa ends in March 2027",
+        "Cultural discomfort with following up"
+      ],
+      "hidden_information": [
+        "She uses a mass-apply browser tool for many of the fifty weekly applications and is ashamed of it; that is why she doesn't recognise some companies",
+        "She keeps a separate list of 8 'dream companies' that she really cares about",
+        "Her parents pay her rent, which adds to the pressure",
+        "She is on the university career service waitlist and has not been seen yet"
+      ],
+      "contradictions": [
+        "Says she applies to fifty jobs a week, but only tracks about ten properly",
+        "Wants to know which applications are alive, but avoids following up, the one thing that would tell her"
+      ],
+      "speaking_style": "polite, careful, answers the question asked and rarely volunteers more; opens up when the interviewer shows genuine curiosity"
+    }
+  ],
+  "problems": [
+    {
+      "id": "pr1",
+      "statement": "I lose track of which applications are still alive, and I miss replies that matter",
+      "segment": "all",
+      "severity": "high",
+      "personas": [
+        "dana",
+        "marcus",
+        "priya"
+      ],
+      "discoverable_via": "asking about the last time something went wrong in the search"
+    },
+    {
+      "id": "pr2",
+      "statement": "Keeping a tracker up to date is extra admin, so I stop using it within days",
+      "segment": "all",
+      "severity": "high",
+      "personas": [
+        "dana",
+        "marcus",
+        "priya"
+      ],
+      "discoverable_via": "asking about tools they tried and why they stopped"
+    },
+    {
+      "id": "pr3",
+      "statement": "I don't know when or how to follow up without looking desperate or rude",
+      "segment": "career switchers, international graduates",
+      "severity": "medium",
+      "personas": [
+        "dana",
+        "priya"
+      ],
+      "discoverable_via": "asking what happens after they apply"
+    },
+    {
+      "id": "pr4",
+      "statement": "With a deadline looming, I can't tell where to put my limited energy",
+      "segment": "international graduates, laid-off professionals",
+      "severity": "high",
+      "personas": [
+        "priya",
+        "marcus"
+      ],
+      "discoverable_via": "asking what is at stake and what constraints they face"
+    },
+    {
+      "id": "pr5",
+      "statement": "Silence and rejections without reasons leave me guessing what to fix",
+      "segment": "all",
+      "severity": "medium",
+      "personas": [
+        "dana",
+        "marcus",
+        "priya"
+      ],
+      "discoverable_via": "asking about the hardest part of the week"
+    },
+    {
+      "id": "pr6",
+      "statement": "Referrals vanish: I don't know if they went in or who to ask",
+      "segment": "laid-off experienced professionals",
+      "severity": "medium",
+      "personas": [
+        "marcus"
+      ],
+      "discoverable_via": "asking how they got their recent interviews"
+    }
+  ],
+  "experiment_results": [
+    {
+      "id": "er1",
+      "assumption_theme": "Job seekers want applications captured automatically and will install a browser extension",
+      "fits_methods": [
+        "fake_door",
+        "landing_page",
+        "customer_interview"
+      ],
+      "result": "Fake-door button 'Auto-log from LinkedIn' shown to 1,200 active users for two weeks: 168 clicked (14%). Of 40 who joined the waitlist and were interviewed, 26 said they also apply on company career pages, which the extension would not cover.",
+      "interpretation_notes": "Interest is real, but clicks are not retention, and coverage of where people actually apply is a big gap."
+    },
+    {
+      "id": "er2",
+      "assumption_theme": "Users will follow up if prompted at the right time; reminders help",
+      "fits_methods": [
+        "concierge",
+        "prototype_usability",
+        "customer_interview"
+      ],
+      "result": "Concierge test: 12 users got a personal nudge plus a drafted follow-up message 7 days after applying. 9 sent the follow-up and 3 got a reply within a week. In the previous week, with a reminder but no draft, 2 of 12 followed up.",
+      "interpretation_notes": "Knowing what to write mattered more than the reminder. Twelve people is a small sample; the concierge effect may inflate it."
+    },
+    {
+      "id": "er3",
+      "assumption_theme": "Users will pay for Pro / willingness to pay for automation",
+      "fits_methods": [
+        "landing_page",
+        "fake_door",
+        "data_analysis"
+      ],
+      "result": "Pricing page test: 'Pro with auto-logging' at 8 EUR/month shown to 900 free users: 19 started checkout (2.1%), far below the 9% the team expected from interviews where people said they would pay.",
+      "interpretation_notes": "A classic say/do gap: interview statements about paying overstate behavior."
+    },
+    {
+      "id": "er4",
+      "assumption_theme": "We can technically detect applications from email or job sites",
+      "fits_methods": [
+        "technical_spike",
+        "desk_research"
+      ],
+      "result": "Two-day spike: detecting 'application received' emails in Gmail worked for 78% of a 200-email sample. Outlook needs a separate integration. Google's restricted-scope verification for reading mail takes 6 to 8 weeks plus a security assessment.",
+      "interpretation_notes": "Feasible but slow; the real risks are verification time and GDPR, not the parsing."
+    },
+    {
+      "id": "er5",
+      "assumption_theme": "Users understand and act on rejection insights or guidance",
+      "fits_methods": [
+        "prototype_usability",
+        "customer_interview"
+      ],
+      "result": "Prototype test with 6 users of a 'why was I rejected?' checklist: 5 completed it, but only 1 changed anything in their CV afterwards. 4 said they wanted feedback from the actual company, not a checklist.",
+      "interpretation_notes": "The need is real; generic advice does not meet it."
+    }
+  ],
+  "conflicting_evidence": [
+    "Marcus says he doesn't need a tracker, yet missed two interviews and lost four referrals",
+    "Priya says she applies to fifty jobs a week but tracks about ten",
+    "Dana says people would pay for auto-logging, yet abandoned a free tracker in days; the pricing test (er3) contradicts interview enthusiasm"
+  ],
+  "seed": {
+    "outcome": {
+      "metric": "% of active users who update their pipeline at least once a week",
+      "metric_kind": "product",
+      "measurement": "Users with at least one application added or moved in a calendar week, divided by users active in the last 30 days",
+      "baseline": 0.22,
+      "target": 0.35,
+      "window": "Q1 2027",
+      "confidence": "medium",
+      "causal_chain": {
+        "behavior": "weekly pipeline updates",
+        "business_metric": "Pro conversion and retention",
+        "because": "people who keep their pipeline current get value from reminders and stay long enough to pay"
+      }
+    },
+    "evidence": [
+      {
+        "key": "e1",
+        "source": "01",
+        "quote": "I stopped updating it after about week three. It just felt like admin on top of admin.",
+        "segment": "career switchers",
+        "confidence": "high"
+      },
+      {
+        "key": "e2",
+        "source": "01",
+        "quote": "I found a recruiter email from nine days earlier asking for my availability",
+        "segment": "career switchers",
+        "confidence": "high"
+      },
+      {
+        "key": "e3",
+        "source": "01",
+        "quote": "I never remember who I applied to when",
+        "segment": "career switchers",
+        "confidence": "medium"
+      },
+      {
+        "key": "e4",
+        "source": "01",
+        "quote": "I'm never sure if it's too soon or if I look desperate",
+        "segment": "career switchers",
+        "confidence": "medium"
+      },
+      {
+        "key": "e5",
+        "source": "01",
+        "quote": "It wanted me to paste every job in by hand, so I gave up.",
+        "segment": "career switchers",
+        "confidence": "high"
+      },
+      {
+        "key": "e6",
+        "source": "01",
+        "quote": "I rewrote my CV twice this month without knowing what I was fixing.",
+        "segment": "career switchers",
+        "confidence": "high"
+      },
+      {
+        "key": "e7",
+        "source": "01",
+        "quote": "Oh, I think most people would pay for that, for sure.",
+        "segment": "career switchers",
+        "confidence": "low"
+      },
+      {
+        "key": "m1",
+        "source": "02",
+        "quote": "Honestly, I don't really need a tracker. I keep most of it in my head.",
+        "segment": "laid-off experienced professionals",
+        "confidence": "low"
+      },
+      {
+        "key": "m2",
+        "source": "02",
+        "quote": "last month I missed two interview invitations",
+        "segment": "laid-off experienced professionals",
+        "confidence": "high"
+      },
+      {
+        "key": "m3",
+        "source": "02",
+        "quote": "I've lost track of at least four of those.",
+        "segment": "laid-off experienced professionals",
+        "confidence": "high"
+      },
+      {
+        "key": "m4",
+        "source": "02",
+        "quote": "I had to type every role in by hand, and after the second evening I stopped.",
+        "segment": "laid-off experienced professionals",
+        "confidence": "high"
+      },
+      {
+        "key": "m5",
+        "source": "02",
+        "quote": "Silence is worse than a rejection, because I can't plan around it.",
+        "segment": "laid-off experienced professionals",
+        "confidence": "medium"
+      },
+      {
+        "key": "p1",
+        "source": "03",
+        "quote": "I only really track maybe ten a week properly.",
+        "segment": "international graduates on visa deadlines",
+        "confidence": "high"
+      },
+      {
+        "key": "p2",
+        "source": "03",
+        "quote": "Sometimes a company emails me and I don't remember applying.",
+        "segment": "international graduates on visa deadlines",
+        "confidence": "high"
+      },
+      {
+        "key": "p3",
+        "source": "03",
+        "quote": "I need to know which ones are moving and which are dead",
+        "segment": "international graduates on visa deadlines",
+        "confidence": "medium"
+      },
+      {
+        "key": "p4",
+        "source": "03",
+        "quote": "I'm scared to follow up.",
+        "segment": "international graduates on visa deadlines",
+        "confidence": "medium"
+      },
+      {
+        "key": "p5",
+        "source": "03",
+        "quote": "I never know what to write, so I usually don't.",
+        "segment": "international graduates on visa deadlines",
+        "confidence": "high"
+      },
+      {
+        "key": "p6",
+        "source": "03",
+        "quote": "I apply to around fifty jobs a week",
+        "segment": "international graduates on visa deadlines",
+        "confidence": "low"
+      }
+    ],
+    "opportunities": [
+      {
+        "key": "o1",
+        "phrasing": "I lose track of which applications are still alive",
+        "opp_type": "friction",
+        "segment": "all",
+        "evidence": [
+          "e2",
+          "m2",
+          "p2",
+          "p3"
+        ]
+      },
+      {
+        "key": "o2",
+        "phrasing": "Keeping a tracker up to date feels like admin I can't keep up with",
+        "opp_type": "friction",
+        "segment": "all",
+        "evidence": [
+          "e1",
+          "e5",
+          "m4",
+          "p1"
+        ]
+      },
+      {
+        "key": "o3",
+        "phrasing": "I don't know when or how to follow up without looking desperate",
+        "opp_type": "anxiety",
+        "segment": "career switchers, international graduates",
+        "evidence": [
+          "e3",
+          "e4",
+          "p4",
+          "p5"
+        ]
+      },
+      {
+        "key": "o4",
+        "phrasing": "I can't tell why I'm rejected, so I don't know what to fix",
+        "opp_type": "unmet_need",
+        "segment": "all",
+        "evidence": [
+          "e6",
+          "m5"
+        ]
+      }
+    ],
+    "solutions": [
+      {
+        "key": "s1",
+        "opportunity": "o2",
+        "description": "A browser extension that logs an application automatically when you apply on a job site",
+        "sol_type": "product"
+      },
+      {
+        "key": "s2",
+        "opportunity": "o2",
+        "description": "A weekly 10-minute concierge check-in where a coach updates your pipeline from your inbox with you",
+        "sol_type": "ops"
+      },
+      {
+        "key": "s3",
+        "opportunity": "o2",
+        "description": "Ask only for company and role at first, and collect details later when something happens",
+        "sol_type": "sequencing"
+      }
+    ],
+    "assumptions": [
+      {
+        "solution": "s1",
+        "category": "desirability",
+        "statement": "Job seekers will install a browser extension that reads the job sites they apply on",
+        "uncertainty": 4,
+        "damage_if_wrong": 5
+      },
+      {
+        "solution": "s1",
+        "category": "usability",
+        "statement": "Users will notice and correct applications the extension logs wrongly",
+        "uncertainty": 3,
+        "damage_if_wrong": 3
+      },
+      {
+        "solution": "s1",
+        "category": "feasibility",
+        "statement": "We can reliably detect a submitted application on LinkedIn and the top job boards",
+        "uncertainty": 4,
+        "damage_if_wrong": 4
+      },
+      {
+        "solution": "s1",
+        "category": "viability",
+        "statement": "Automatic logging makes users more likely to pay for the 8 EUR plan",
+        "uncertainty": 4,
+        "damage_if_wrong": 4
+      }
+    ]
+  }
+}

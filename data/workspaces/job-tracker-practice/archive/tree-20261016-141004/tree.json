@@ -1,0 +1,1534 @@
+{
+  "nodes": [
+    {
+      "id": "out-001",
+      "owner": "outcome-framer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:07:06.587423Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:07:06.587423Z",
+          "by": "outcome-framer",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created"
+        },
+        {
+          "at": "2026-10-16T11:07:53.316984Z",
+          "by": "pm",
+          "from_status": "proposed",
+          "to_status": "active",
+          "reason": "good approach"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "outcome",
+      "status": "active",
+      "metric": "% of new signups who update their pipeline in week 4 after signup",
+      "metric_kind": "product",
+      "baseline": 22.0,
+      "target": 29.0,
+      "window": "Q1 2027",
+      "causal_chain": {
+        "behavior": "More signups keep updating their job-search pipeline in week 4 (sustained weekly tracking habit)",
+        "business_metric": "Paid subscribers (currently ~360 = 9% of 4,000 signups; goal +30% to ~468 by end of Q1 2027)",
+        "because": "Users who still track their search after the first month have a live pipeline stored in the product and keep getting value from it, so they are more likely to hit paid-plan limits and see the 8 EUR/month as worth paying. ASSUMPTION to verify: week-4 active users convert at a higher rate than inactive ones. A 22% to 29% rise (+32% relative) would give roughly +30% paid subscribers if conversion among active users holds."
+      }
+    },
+    {
+      "id": "dec-001",
+      "owner": "pm",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:07:53.317986Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:07:53.317986Z",
+          "by": "pm",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "what_changed": "out-001 proposed -> active: good approach",
+      "decided_by": "pm"
+    },
+    {
+      "id": "ev-001",
+      "owner": "interview-synthesizer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:08:45.278153Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:08:45.278153Z",
+          "by": "interview-synthesizer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "source": "01",
+      "date": "2026-10-16",
+      "segment": "career switcher",
+      "signal_kind": "verbatim",
+      "quote": "I had a spreadsheet, but I stopped updating it after about week three. It just felt like admin on top of admin.",
+      "confidence": "high",
+      "synthetic": true
+    },
+    {
+      "id": "ev-002",
+      "owner": "interview-synthesizer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:08:45.978680Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:08:45.978680Z",
+          "by": "interview-synthesizer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "source": "01",
+      "date": "2026-10-16",
+      "segment": "career switcher",
+      "signal_kind": "verbatim",
+      "quote": "I went through my inbox, searching each company name. It took me almost two hours.",
+      "confidence": "high",
+      "synthetic": true
+    },
+    {
+      "id": "ev-003",
+      "owner": "interview-synthesizer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:08:46.713403Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:08:46.713403Z",
+          "by": "interview-synthesizer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "source": "01",
+      "date": "2026-10-16",
+      "segment": "career switcher",
+      "signal_kind": "verbatim",
+      "quote": "I found a recruiter email from nine days earlier asking for my availability. Nine days. I'd missed it because it went to the promotions tab.",
+      "confidence": "high",
+      "synthetic": true
+    },
+    {
+      "id": "ev-004",
+      "owner": "interview-synthesizer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:08:48.034978Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:08:48.034978Z",
+          "by": "interview-synthesizer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "source": "01",
+      "date": "2026-10-16",
+      "segment": "career switcher",
+      "signal_kind": "verbatim",
+      "quote": "I wrote back anyway, but they'd already filled the interview slots. I kept thinking: how many others have I lost like that and never found out?",
+      "confidence": "high",
+      "synthetic": true
+    },
+    {
+      "id": "ev-005",
+      "owner": "interview-synthesizer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:08:48.201264Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:08:48.201264Z",
+          "by": "interview-synthesizer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "source": "01",
+      "date": "2026-10-16",
+      "segment": "career switcher",
+      "signal_kind": "verbatim",
+      "quote": "I check my email maybe five times a day now, which is exhausting. And I've started forwarding anything from a recruiter to a separate address.",
+      "confidence": "medium",
+      "synthetic": true
+    },
+    {
+      "id": "ev-006",
+      "owner": "interview-synthesizer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:08:48.736912Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:08:48.736912Z",
+          "by": "interview-synthesizer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "source": "01",
+      "date": "2026-10-16",
+      "segment": "career switcher",
+      "signal_kind": "verbatim",
+      "quote": "I never remember who I applied to when. When I do follow up, I'm never sure if it's too soon or if I look desperate.",
+      "confidence": "medium",
+      "synthetic": true
+    },
+    {
+      "id": "ev-007",
+      "owner": "interview-synthesizer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:08:49.408431Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:08:49.408431Z",
+          "by": "interview-synthesizer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "source": "01",
+      "date": "2026-10-16",
+      "segment": "career switcher",
+      "signal_kind": "verbatim",
+      "quote": "I tried Huntr for a few days. It wanted me to paste every job in by hand, so I gave up.",
+      "confidence": "high",
+      "synthetic": true
+    },
+    {
+      "id": "ev-008",
+      "owner": "interview-synthesizer",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:08:50.206193Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:08:50.206193Z",
+          "by": "interview-synthesizer",
+          "from_status": null,
+          "to_status": "raw",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "evidence",
+      "status": "raw",
+      "source": "01",
+      "date": "2026-10-16",
+      "segment": "career switcher",
+      "signal_kind": "verbatim",
+      "quote": "I got four automated rejections last week and I can't tell if it's my CV, my lack of experience, or just volume. I rewrote my CV twice this month without knowing what I was fixing.",
+      "confidence": "high",
+      "synthetic": true
+    },
+    {
+      "id": "opp-001",
+      "owner": "opportunity-finder",
+      "parent_id": "out-001",
+      "evidence_ids": [
+        "ev-001",
+        "ev-007"
+      ],
+      "created_at": "2026-10-16T11:13:57.077669Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:13:57.077669Z",
+          "by": "opportunity-finder",
+          "from_status": null,
+          "to_status": "candidate",
+          "reason": "created"
+        },
+        {
+          "at": "2026-10-16T11:15:16.713726Z",
+          "by": "pm",
+          "from_status": "candidate",
+          "to_status": "active",
+          "reason": "good one"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "opportunity",
+      "status": "active",
+      "phrasing": "Updating my tracker by hand feels like admin on top of admin, so I give up after a few weeks",
+      "opp_type": "friction",
+      "reach_estimate": "Likely a large share of signups: manual upkeep is the direct cause of week-3/4 drop-off. Evidence from one interviewee (two sources), so reach is unvalidated.",
+      "rank": null,
+      "rank_rationale": null,
+      "not_now": false
+    },
+    {
+      "id": "opp-002",
+      "owner": "opportunity-finder",
+      "parent_id": "out-001",
+      "evidence_ids": [
+        "ev-003",
+        "ev-004",
+        "ev-005"
+      ],
+      "created_at": "2026-10-16T11:13:58.555196Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:13:58.555196Z",
+          "by": "opportunity-finder",
+          "from_status": null,
+          "to_status": "candidate",
+          "reason": "created"
+        },
+        {
+          "at": "2026-10-16T11:27:15.387180Z",
+          "by": "pm",
+          "from_status": "candidate",
+          "to_status": "active",
+          "reason": "good one"
+        },
+        {
+          "at": "2026-10-16T11:41:36.142249Z",
+          "by": "pm",
+          "from_status": "active",
+          "to_status": "parked",
+          "reason": "good"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "opportunity",
+      "status": "parked",
+      "phrasing": "I'm afraid recruiter replies are getting buried in my inbox and I'm losing chances without knowing it",
+      "opp_type": "anxiety",
+      "reach_estimate": "Probably most active job seekers who apply to many roles by email; strong emotional pull (checking email 5x/day, forwarding recruiter mail). Based on one interviewee so far.",
+      "rank": null,
+      "rank_rationale": null,
+      "not_now": false
+    },
+    {
+      "id": "opp-003",
+      "owner": "opportunity-finder",
+      "parent_id": "out-001",
+      "evidence_ids": [
+        "ev-002",
+        "ev-006"
+      ],
+      "created_at": "2026-10-16T11:13:59.831093Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:13:59.831093Z",
+          "by": "opportunity-finder",
+          "from_status": null,
+          "to_status": "candidate",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "opportunity",
+      "status": "candidate",
+      "phrasing": "I can't remember who I applied to and when, so I don't know if following up is too soon",
+      "opp_type": "unmet_need",
+      "reach_estimate": "Likely broad: anyone running more than a handful of applications. Reconstructing history from the inbox took about two hours for one interviewee.",
+      "rank": null,
+      "rank_rationale": null,
+      "not_now": false
+    },
+    {
+      "id": "dec-002",
+      "owner": "pm",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-001",
+        "ev-007"
+      ],
+      "created_at": "2026-10-16T11:15:16.715723Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:15:16.715723Z",
+          "by": "pm",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "what_changed": "opp-001 candidate -> active: good one",
+      "decided_by": "pm"
+    },
+    {
+      "id": "sol-001",
+      "owner": "solution-generator",
+      "parent_id": "opp-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:15:32.404812Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:15:32.404812Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "Email-forward capture: each user gets a personal forwarding address. Forwarding (or auto-forwarding via a filter) a job application confirmation or recruiter email creates or updates the pipeline card automatically, parsing company, role and date.",
+      "sol_type": "product",
+      "addresses": "Removes manual data entry, the cause of 'admin on top of admin' (ev-001) and the paste-every-job-by-hand problem (ev-007). The pipeline updates as a side effect of mail the user already receives.",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-002",
+      "owner": "solution-generator",
+      "parent_id": "opp-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:15:32.404812Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:15:32.404812Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "One-tap weekly check-in: a Sunday-evening email or push lists the user's active applications, each with one-tap status buttons (no reply, interview, rejected, offer). The whole update takes about 60 seconds, with no login or spreadsheet.",
+      "sol_type": "sequencing",
+      "addresses": "Replaces open-ended 'go update your tracker' work with a short, scheduled, bounded ritual. This shrinks the per-update effort that made the user quit around week three (ev-001) and moves updating to a fixed moment instead of ad hoc.",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-003",
+      "owner": "solution-generator",
+      "parent_id": "opp-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:15:32.404812Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:15:32.405812Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "Concierge setup in week 1: for new signups, a human onboarding person spends 15 minutes on a call or async (screen share or sent CSV) importing the user's existing spreadsheet, inbox searches and job links into the pipeline. They then set up the first forwarding rules with the user.",
+      "sol_type": "ops",
+      "addresses": "Takes the heaviest manual burden off the user at the point where habits form, so the tracker starts full and current instead of requiring the by-hand entry that made users quit (ev-001, ev-007). It also reveals which data-entry steps users find most painful.",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-004",
+      "owner": "solution-generator",
+      "parent_id": "opp-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:15:32.405812Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:15:32.405812Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "Reframe tracking as a 'two-minute Friday review' using a short guided education sequence (email series plus in-app prompts). It shows how people who keep a live pipeline use it to decide follow-ups, with a template of the minimum fields to record (company, date, status) and a permission-to-skip rule: log only what changes.",
+      "sol_type": "education",
+      "addresses": "Reduces the perceived workload by teaching a minimal-entry method and showing the payoff of each update, so updating feels like part of the search instead of extra admin (ev-001). Fewer required fields lowers the effort behind abandonment.",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-005",
+      "owner": "solution-generator",
+      "parent_id": "opp-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:15:32.405812Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:15:32.405812Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "Make the tracker deliberately impossible to update by hand: there is no edit form. The only way to change the pipeline is to send a message to it, such as a voice note, a text to a chat bot, or a one-line reply ('Spotify rejected me'). The system interprets the message and files it.",
+      "sol_type": "weird",
+      "addresses": "Attacks the 'admin' feeling by removing the tracker UI entirely. Updating becomes a casual sentence, not form-filling or pasting (ev-007), so the effort per update approaches that of a quick message and not a spreadsheet chore (ev-001).",
+      "duplicate_of": null
+    },
+    {
+      "id": "asm-001",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.621479Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.621479Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "value",
+      "statement": "Users will keep forwarding emails (or set up auto-forward filters) after the first week, because forwarding feels meaningfully lighter than manual updating.",
+      "uncertainty": 4,
+      "damage_if_wrong": 5,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-002",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.621479Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.621479Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "value",
+      "statement": "Most of the pipeline-changing events users care about (applications, interviews, rejections, offers) arrive as emails, so forwarding captures enough to keep the pipeline live.",
+      "uncertainty": 3,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-003",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "value",
+      "statement": "Users who have captured pipeline cards automatically will update their pipeline in week 4 (reaching the 22% to 29% target) rather than just letting the auto-captured data sit unused.",
+      "uncertainty": 4,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-004",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "value",
+      "statement": "Many applications happen off-email (job board 'Apply' clicks, LinkedIn, phone calls, referrals), and users will not mind adding those by hand, so the cards created by forwarding are not an incomplete picture that erodes trust.",
+      "uncertainty": 4,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-005",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "usability",
+      "statement": "Users will understand how to find their personal forwarding address and set up an auto-forward filter in Gmail/Outlook without help.",
+      "uncertainty": 4,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-006",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        },
+        {
+          "at": "2026-10-16T11:17:24.491656Z",
+          "by": "pm",
+          "from_status": "untested",
+          "to_status": "supported",
+          "reason": "good"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "supported",
+      "category": "usability",
+      "statement": "Users will remember to manually forward emails, or will trust an auto-forward filter, without feeling it is a new chore on top of admin.",
+      "uncertainty": 4,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-007",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "usability",
+      "statement": "Users will review and correct mis-parsed or duplicate cards quickly, and will not abandon the product when a parse is wrong.",
+      "uncertainty": 3,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-008",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "feasibility",
+      "statement": "We can parse company, role and date accurately (e.g. 90% or better) from varied confirmation and recruiter emails, including ATS-generated, forwarded-with-headers and non-English formats.",
+      "uncertainty": 4,
+      "damage_if_wrong": 5,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-009",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "feasibility",
+      "statement": "We can reliably match an incoming email to an existing card (update vs create) without creating many duplicates or wrong merges.",
+      "uncertainty": 4,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-010",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "feasibility",
+      "statement": "Gmail and Outlook auto-forward setup (including the forwarding verification step) will work for typical users, and forwarded mail will not be blocked, flagged as spam, or have sender identity lost.",
+      "uncertainty": 3,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-011",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "feasibility",
+      "statement": "We can build and run the inbound email pipeline (per-user addresses, spam and abuse filtering, deliverability) within the team's capacity and Q1 2027 timeline.",
+      "uncertainty": 3,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-012",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "viability",
+      "statement": "Users will accept sending us the content of job-related emails (personal data, possibly sensitive details) and we can comply with GDPR (consent, minimization, deletion, processor agreements).",
+      "uncertainty": 3,
+      "damage_if_wrong": 5,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-013",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "viability",
+      "statement": "Per-email parsing costs (e.g. LLM or parsing service plus inbound email service) stay low enough relative to the 8 EUR/month price to protect margins.",
+      "uncertainty": 3,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-014",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:16:36.623008Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:16:36.623008Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "viability",
+      "statement": "Week-4 active users convert to paid at a higher rate than inactive ones, so lifting week-4 updating via forwarding will raise paid subscribers by roughly 30%.",
+      "uncertainty": 4,
+      "damage_if_wrong": 5,
+      "also_applies_to": []
+    },
+    {
+      "id": "dec-003",
+      "owner": "pm",
+      "parent_id": null,
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:17:24.493661Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:17:24.493661Z",
+          "by": "pm",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "what_changed": "asm-006 untested -> supported: good",
+      "decided_by": "pm"
+    },
+    {
+      "id": "asm-015",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:18:16.801936Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:18:16.801936Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "value",
+      "statement": "The forwarding habit seen in one interviewee (ev-005, forwarding recruiter emails to a separate address) will generalize to the wider signup base, not just this one career switcher.",
+      "uncertainty": 5,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-016",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:18:16.801936Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:18:16.801936Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "value",
+      "statement": "Users stop updating at week 3-4 mainly because manual entry is tedious, not because their search ended, stalled or lost momentum, so removing entry effort will keep them tracking.",
+      "uncertainty": 3,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-017",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:18:16.801936Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:18:16.801936Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "value",
+      "statement": "Users with an existing history (spreadsheet, past applications in the inbox, ev-002) will accept starting from forward-only capture without needing their backlog imported, and will not see an empty or partial pipeline as not worth the effort.",
+      "uncertainty": 4,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-018",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:18:16.801936Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:18:16.801936Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "usability",
+      "statement": "Users will be able to forward emails from their phone, where much job email is read, as easily as from desktop.",
+      "uncertainty": 3,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-019",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:18:16.801936Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:18:16.801936Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "feasibility",
+      "statement": "We can accurately infer status changes (applied, interview invite, rejection, offer) from email content, not just company, role and date, so cards move to the right stage automatically.",
+      "uncertainty": 4,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-020",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:18:16.801936Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:18:16.801936Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "viability",
+      "statement": "Auto-captured cards will not push users into the paid-plan limit so fast that they churn at the paywall instead of converting, and the free/paid limit design still supports converting at 8 EUR/month.",
+      "uncertainty": 3,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-021",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:25:32.619258Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:25:32.619258Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "value",
+      "statement": "Users will forward or auto-forward the emails that matter even when those emails land in Promotions/Spam tabs or a second mailbox, so the buried-recruiter-email problem (ev-003) does not leave holes in the pipeline.",
+      "uncertainty": 4,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-022",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:25:32.619258Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:25:32.619258Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "value",
+      "statement": "Users will see a pipeline built from forwarded emails as more useful than the manual spreadsheet or Huntr, because a card that is captured but lacks the user's own notes and context still helps them decide when to follow up (opp-003).",
+      "uncertainty": 3,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-023",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:25:32.619258Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:25:32.619258Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "usability",
+      "statement": "Users will trust that forwarding worked, because they will get clear confirmation or visible feedback (new card, 'could not parse' notice) without having to open the product to check.",
+      "uncertainty": 4,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-024",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:25:32.619258Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:25:32.619258Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "usability",
+      "statement": "Users who job-search from an employer-managed work mailbox, or who have several email accounts, will be able and willing to forward from them (work IT policies may block external auto-forwarding).",
+      "uncertainty": 3,
+      "damage_if_wrong": 2,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-025",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:25:32.619258Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:25:32.619258Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "feasibility",
+      "statement": "We can accept forwarded mail from users safely: spoofed or malicious senders cannot inject cards into another user's pipeline by guessing or leaking the personal forwarding address, and we can rotate addresses.",
+      "uncertainty": 3,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-026",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:25:32.619258Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:25:32.619258Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "feasibility",
+      "statement": "We can tell users' own forwards apart from mail that is unrelated to job search (newsletters, personal mail swept up by a broad auto-forward filter) and ignore or discard that content.",
+      "uncertainty": 4,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-027",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:25:32.619258Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:25:32.619258Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "viability",
+      "statement": "Email-forward capture differentiates us enough from competitors that already offer inbox integrations or browser capture (e.g. Huntr, Simplify), so users choose and stay with us for it.",
+      "uncertainty": 4,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-028",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:25:32.619258Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:25:32.619258Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "viability",
+      "statement": "Stored content from non-job emails swept in by auto-forward (and the resulting data-breach and deletion obligations) will not create legal or brand risk beyond what our current GDPR setup covers.",
+      "uncertainty": 3,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-029",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:26:18.664903Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:26:18.664903Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "value",
+      "statement": "Users who stopped tracking at week 3-4 will find forwarding enough of a relief that they would choose it over the alternatives (manual entry, Huntr, a one-tap weekly check-in), and not merely tolerate it, because the evidence so far comes from one interviewee.",
+      "uncertainty": 4,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-030",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:26:18.664903Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:26:18.664903Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "usability",
+      "statement": "Users will complete the forwarding-address and auto-forward filter setup during their first session or first days, before their motivation fades, rather than postponing it and never finishing.",
+      "uncertainty": 4,
+      "damage_if_wrong": 5,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-031",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:26:18.664903Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:26:18.664903Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "feasibility",
+      "statement": "We can define and measure the week-4 'updates pipeline' metric so that it separates user-driven engagement from cards auto-created by forwarded emails, so that a rise in the metric reflects a real habit and not just passive capture.",
+      "uncertainty": 3,
+      "damage_if_wrong": 4,
+      "also_applies_to": []
+    },
+    {
+      "id": "asm-032",
+      "owner": "assumption-mapper",
+      "parent_id": "sol-001",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:26:18.664903Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:26:18.664903Z",
+          "by": "assumption-mapper",
+          "from_status": null,
+          "to_status": "untested",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "assumption",
+      "status": "untested",
+      "category": "viability",
+      "statement": "We can handle the support load from failed parses, missing emails and forwarding-setup problems with the current team without eroding the margin on an 8 EUR/month plan.",
+      "uncertainty": 4,
+      "damage_if_wrong": 3,
+      "also_applies_to": []
+    },
+    {
+      "id": "dec-004",
+      "owner": "pm",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-003",
+        "ev-004",
+        "ev-005"
+      ],
+      "created_at": "2026-10-16T11:27:15.390169Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:27:15.390169Z",
+          "by": "pm",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "what_changed": "opp-002 candidate -> active: good one",
+      "decided_by": "pm"
+    },
+    {
+      "id": "sol-006",
+      "owner": "solution-generator",
+      "parent_id": "opp-002",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:27:30.322579Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:27:30.322579Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "Inbox sweep scan: with read-only Gmail/Outlook connection, the product scans Promotions/Spam/Other tabs and all folders daily for messages that look like recruiter outreach (interview, availability, next steps) and surfaces them in a 'Needs reply' list with the age of each message. Push or email alert for any unanswered recruiter message older than 24h.",
+      "sol_type": "product",
+      "addresses": "Directly removes the fear of buried replies by checking the places recruiter emails get lost (ev-003 promotions tab) and alerting before slots fill (ev-004), so the user no longer has to wonder what was missed.",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-007",
+      "owner": "solution-generator",
+      "parent_id": "opp-002",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:27:30.322579Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:27:30.322579Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "Weekly 'nothing missed' audit email: every Monday the user gets a short report stating how many recruiter-looking messages arrived, how many were answered, and any unanswered ones, including an explicit 'zero missed' confirmation when clean. Based on the user's own one-tap confirmations or a connected inbox scan.",
+      "sol_type": "sequencing",
+      "addresses": "Gives a scheduled moment of reassurance (or discovery) so the user can stop compulsively checking email five times a day (ev-005) and gains certainty about whether chances are being lost silently (ev-004).",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-008",
+      "owner": "solution-generator",
+      "parent_id": "opp-002",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:27:30.322579Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:27:30.322579Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "Education: a 10-minute 'recruiter-proof inbox' guide delivered in onboarding. It covers creating a Gmail/Outlook filter that labels and stars mail containing words like 'interview', 'availability', 'application', moving the Promotions-tab senders to Primary, and adding recruiter domains to a safe list. Includes a one-time 'rescue your last 30 days' search checklist.",
+      "sol_type": "education",
+      "addresses": "Teaches users to stop recruiter mail landing in Promotions (cause in ev-003) and to find already-buried messages, reducing both actual misses and the fear of unknown misses.",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-009",
+      "owner": "solution-generator",
+      "parent_id": "opp-002",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:27:30.322579Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:27:30.322579Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "Human 'inbox rescue' ops service: in the first week, a team member (with user consent and temporary access, or via screen share) does a one-time audit of the user's last 30-60 days of inbox and spam for unanswered recruiter messages and sends a short findings report plus a reply-priority list.",
+      "sol_type": "ops",
+      "addresses": "Resolves the uncertainty behind 'how many others have I lost like that' (ev-004) by actually finding any buried replies now, and replaces the anxiety with a known answer.",
+      "duplicate_of": null
+    },
+    {
+      "id": "sol-010",
+      "owner": "solution-generator",
+      "parent_id": "opp-002",
+      "evidence_ids": [],
+      "created_at": "2026-10-16T11:27:30.322579Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:27:30.322579Z",
+          "by": "solution-generator",
+          "from_status": null,
+          "to_status": "proposed",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "solution",
+      "status": "proposed",
+      "description": "Weird: deliberately plant a 'decoy recruiter' test. The product sends the user a few fake recruiter-style emails (clearly marked in the headers, from a known test sender) at random times, including into the Promotions tab. It measures whether and how fast each is noticed and shows the user their personal detection rate and which tabs hide mail from them.",
+      "sol_type": "weird",
+      "addresses": "Turns the invisible risk of missing recruiter replies (ev-003, ev-004) into a measured one, showing users where their inbox blind spots are so they can fix them, rather than living with unknown losses.",
+      "duplicate_of": null
+    },
+    {
+      "id": "dec-005",
+      "owner": "pm",
+      "parent_id": null,
+      "evidence_ids": [
+        "ev-003",
+        "ev-004",
+        "ev-005"
+      ],
+      "created_at": "2026-10-16T11:41:36.145246Z",
+      "history": [
+        {
+          "at": "2026-10-16T11:41:36.145246Z",
+          "by": "pm",
+          "from_status": null,
+          "to_status": "logged",
+          "reason": "created"
+        }
+      ],
+      "archived": false,
+      "archived_reason": null,
+      "type": "decision",
+      "status": "logged",
+      "what_changed": "opp-002 active -> parked: good",
+      "decided_by": "pm"
+    }
+  ]
+}
