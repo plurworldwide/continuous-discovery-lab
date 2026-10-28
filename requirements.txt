@@ -1,0 +1,8 @@
+﻿claude-agent-sdk==0.2.167
+pydantic
+python-dotenv
+pytest
+fastapi
+uvicorn
+python-multipart
+pypdf

@@ -1,0 +1,15 @@
+﻿# secrets: the real key stays local; .env.example (a placeholder) is committed
+.env
+
+# local environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.playwright-mcp/
+
+# workspaces, the browser profile, logs and the Learning Journal: personal data
+data/
+
+# CLI exports
+*-tree.json
+*-report.md
