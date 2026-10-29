@@ -193,6 +193,19 @@ class Slug(BaseModel):
     slug: str
 
 
+class DeleteCase(BaseModel):
+    slug: str
+
+
+@app.post("/api/workspaces/delete")
+def delete_workspace(d: DeleteCase):
+    _guard()
+    try:
+        return {"message": workspace.delete(d.slug)}
+    except TreeError as e:
+        raise _bad(e)
+
+
 @app.post("/api/workspaces/active")
 def switch_workspace(s: Slug):
     _guard()

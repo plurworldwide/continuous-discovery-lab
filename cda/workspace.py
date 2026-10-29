@@ -139,6 +139,24 @@ def active() -> Workspace:
         return first
 
 
+def delete(slug: str) -> str:
+    """Remove a case from the app. Its folder moves to data/trash/ (not shared, not in git),
+    so a mistaken delete can still be recovered by hand."""
+    ws = Workspace(slug)
+    was_active = ACTIVE.exists() and ACTIVE.read_text(encoding="utf-8").strip() == slug
+    trash = DATA / "trash"
+    trash.mkdir(parents=True, exist_ok=True)
+    target = trash / f"{slug}-{datetime.now():%Y%m%d-%H%M%S}"
+    shutil.move(str(ws.root), target)
+    if was_active:
+        rest = [p.name for p in sorted(ROOT.iterdir()) if (p / "workspace.json").exists()]
+        if rest:
+            set_active(rest[0])
+        else:
+            ACTIVE.unlink(missing_ok=True)      # the next request creates the starter case again
+    return f"deleted '{ws.name}' (moved to {target.as_posix()})"
+
+
 def set_active(slug: str) -> Workspace:
     ws = Workspace(slug)
     ACTIVE.write_text(slug, encoding="utf-8")

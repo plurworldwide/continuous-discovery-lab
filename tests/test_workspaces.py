@@ -126,3 +126,12 @@ def test_synthetic_only_opportunity_is_info_not_warning(tmp_path):
                   opp_type="friction", evidence_ids=["ev-001", "ev-002"]), by="finder")
     flag = next(f for f in run_checks(tree) if f.rule == "needs-customer-validation")
     assert flag.severity == "info" and "synthetic" in flag.message
+
+
+def test_delete_moves_the_case_to_trash():
+    a = workspace.create("Keep me", "scenario")
+    b = workspace.create("Delete me", "url", url="https://example.com")
+    msg = workspace.delete(b.slug)
+    assert "trash" in msg and not b.root.exists()
+    assert any((workspace.DATA / "trash").iterdir())
+    assert workspace.active().slug == a.slug          # the active case moves to one that still exists

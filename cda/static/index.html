@@ -498,11 +498,12 @@ async function act(fn, okMsg) {
   try { await fn(); if (okMsg) toast(okMsg); resetForms = true; } catch { /* the error toast is already shown */ }
   await refresh();
 }
-function confirmDialog(titleText, help, { minLen = 10, okLabel = "Confirm", danger = false } = {}) {
+function confirmDialog(titleText, help, { minLen = 10, okLabel = "Confirm", danger = false, placeholder = "Reason (kept with the record)" } = {}) {
   const dlg = $("confirm-dialog");
   $("confirm-title").textContent = titleText;
   $("confirm-help").textContent = help;
   $("confirm-input").value = "";
+  $("confirm-input").placeholder = placeholder;
   $("confirm-ok").textContent = okLabel;
   $("confirm-ok").className = "btn " + (danger ? "danger" : "primary");
   dlg.showModal();
@@ -1462,12 +1463,26 @@ function renderSettings() {
         ${ws.drill ? `<dt>Drill</dt><dd>${esc(S.drills[ws.drill])}</dd>` : ""}</dl>
       ${ws.mode === "autonomous" ? `<label class="row" style="margin-top:18px;cursor:pointer;gap:12px;align-items:flex-start"><span class="switch" style="margin-top:2px"><input type="checkbox" aria-label="Autopilot" ${ws.autopilot ? "checked" : ""} ${dis()} onchange="setAutopilot(this.checked)"><span></span></span>
         <span><b style="font-weight:500">Autopilot</b><br><span class="meta">The AI also approves the outcome, picks the target and shortlists solutions, and logs why. It never validates anything.</span></span></label>` : ""}</div>
-    <div class="card-s"><h2>Cases and exports</h2><div class="row"><button class="btn primary" onclick="openNewCase()">New case</button>
+    <div class="card-s"><h2>Cases</h2>
+      ${S.workspaces.map(w => `<div class="rel" style="cursor:default;padding:10px 8px;border-bottom:1px solid var(--border)">
+        <span style="flex:1">${esc(w.name)} <span class="meta">${w.mode === "coach" ? "practice" : "observe AI"} · ${esc(w.kind)}</span></span>
+        ${w.slug === ws.slug ? '<span class="pill accent">open</span>' : `<button class="btn sm" ${dis()} onclick="switchCase('${w.slug}')">Open</button>`}
+        <button class="btn sm ${armedDelete === w.slug ? "danger" : "ghost danger"}" ${dis()} onclick="deleteCase('${w.slug}')">${armedDelete === w.slug ? "Click again to delete" : "Delete"}</button></div>`).join("")}
+      <div class="row" style="margin-top:14px"><button class="btn primary" onclick="openNewCase()">New case</button>
       <a class="btn" href="/api/export.md">Export discovery report</a><a class="btn" href="/api/export.json">Export tree as JSON</a></div></div>
     <div class="card-s"><h2>Keyboard</h2><dl class="kv"><dt><span class="kbd">Ctrl K</span></dt><dd>Command palette</dd><dt><span class="kbd">/</span></dt><dd>Search (evidence list, or the palette elsewhere)</dd>
       <dt><span class="kbd">F</span></dt><dd>Fit the tree to the screen</dd><dt><span class="kbd">Esc</span></dt><dd>Close the inspector, a form or a dialog</dd><dt><span class="kbd">Ctrl \`</span></dt><dd>Developer details</dd></dl></div>
     <div class="card-s"><h2>Start over</h2><p class="meta">Archives the whole tree with your reason. Nothing is deleted.</p>
       <button class="btn danger" ${dis()} ${S.nodes.length ? "" : "disabled"} onclick="startOver()">Start over…</button></div>`;
+}
+// First click arms the button, the second deletes. The folder moves to data/trash, so it can be recovered by hand.
+let armedDelete = null;
+async function deleteCase(slug) {
+  if (armedDelete !== slug) { armedDelete = slug; render(); return; }
+  armedDelete = null;
+  try { const r = await api("/api/workspaces/delete", { slug }); toast(r.message); } catch { return; }
+  if (slug === S.workspace.slug) { resetCase(); view = null; }
+  await refresh();
 }
 async function startOver() {
   const reason = await confirmDialog("Start over with an empty tree?", "The current tree is archived with this reason, not deleted.", { danger: true, okLabel: "Start over" });
@@ -1529,6 +1544,7 @@ function renderPalette() {
     { label: "Fit tree to screen", hint: "F", run: () => { go("tree"); setTimeout(() => fit(true), 80); } },
     { label: "Developer details", hint: "Ctrl `", run: () => toggleDrawer() },
     { label: "Export discovery report", hint: "download", run: () => { location.href = "/api/export.md"; } },
+    { label: `Delete this case (${S.workspace.name})`, hint: "action", run: () => { go("settings"); deleteCase(S.workspace.slug); } },
     ...S.workspaces.filter(w => w.slug !== S.workspace.slug).map(w => ({ label: `Switch to ${w.name}`, hint: "case", run: () => switchCase(w.slug) })),
   ];
   const nodes = S.nodes.filter(n => live(n) && TYPE[n.type]).map(n => ({ label: title(n), hint: TYPE[n.type], run: () => { go("tree"); selectNode(n.id); } }));

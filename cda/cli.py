@@ -3,6 +3,7 @@
 Workspaces
   python -m cda workspaces                        list workspaces (* = active)
   python -m cda use <slug>                        switch the active workspace
+  python -m cda delete <slug>                     delete a case (moved to data/trash/)
   python -m cda new "Name" --kind scenario|document|url [--mode autonomous|coach]
                 [--file case.pdf] [--url https://...] [--generate "brief"] [--drill prioritization]
 
@@ -98,6 +99,7 @@ def main() -> None:
 
     sub.add_parser("workspaces")
     s = sub.add_parser("use"); s.add_argument("slug")
+    s = sub.add_parser("delete"); s.add_argument("slug")
     s = sub.add_parser("new"); s.add_argument("name")
     s.add_argument("--kind", required=True, choices=workspace.KINDS)
     s.add_argument("--mode", default="autonomous", choices=workspace.MODES)
@@ -144,6 +146,9 @@ def main() -> None:
             for w in workspace.list_all():
                 tag = f"{w.mode}{' drill ' + w.drill if w.drill else ''}"
                 print(f"{'*' if w.slug == current else ' '} {w.slug:28} {w.kind:9} {tag:24} {w.name}")
+            return
+        if a.cmd == "delete":
+            print(workspace.delete(a.slug))
             return
         if a.cmd == "use":
             print(f"active workspace: {workspace.set_active(a.slug).name}")
