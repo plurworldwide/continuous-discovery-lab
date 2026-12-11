@@ -1,21 +1,13 @@
-﻿# secrets: the real key stays local; .env.example (a placeholder) is committed
+# local only
 .env
+.claude/
+node_modules/
+.DS_Store
 
-# local environment and caches
+# leftovers of the previous Python version (never committed)
+cda/
+data/
 .venv/
 __pycache__/
 .pytest_cache/
 .playwright-mcp/
-
-# data/: only the discovery cases and the Learning Journal are tracked.
-# The browser profile (login sessions, cookies), logs, the agent sandbox and
-# server files stay on this machine.
-data/*
-!data/workspaces/
-!data/learning_journal.json
-data/workspaces/active.txt
-*.tmp
-
-# CLI exports
-*-tree.json
-*-report.md

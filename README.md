@@ -1,248 +1,101 @@
-# Continuous Discovery Lab
+# Continuous Discovery: a guided Opportunity Solution Tree
 
-An AI-powered environment for practising continuous product discovery (Teresa Torres'
-*Continuous Discovery Habits* and Opportunity Solution Trees) without real customers, a
-team or an employer. It has two independent agents that share one tree model and one set
-of evidence rules:
+A free, no-install web app that walks you through Teresa Torres' continuous discovery method one step at a time, builds your **Opportunity Solution Tree** as you go, and puts an AI **coach** on every step to challenge what you wrote.
 
-| | **Agent 1: Autonomous Discovery** | **Agent 2: Practice Coach** |
-| --- | --- | --- |
-| Who does the work | The AI. You watch and decide at the gates. | You. The AI coaches. |
-| What you get | A full discovery cycle with a Decision Journal you can inspect | Simulated customers to interview, a coach per step, scores and a Learning Journal |
-| Starts from | A practice product, a PDF/Markdown case, or a live URL | The same three, plus 15-30 minute focused drills |
+**You write everything. The app enforces the order. The coaches only review.**
 
-Its job is not to generate ideas faster. Its job is to make every product decision
-traceable to evidence, keep synthetic and expert material visibly apart from real customer
-evidence, and make skipping a step expensive.
+It ships with **no sample data and no simulated customers**. A new project is empty. Every interview, quote, opportunity and test result in your tree is something you typed, from real customers.
 
-Built with Python 3.12 and the [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk),
-with a local web app and a command line.
+> Unofficial and independent. Based on Teresa Torres' book *Continuous Discovery Habits* and her public writing at [producttalk.org](https://www.producttalk.org/opportunity-solution-trees/). Not affiliated with or endorsed by Teresa Torres or Product Talk. The step descriptions here are paraphrased; read the book for the real thing.
 
-## Design principles
+## What is product discovery?
 
-| Principle | How the code enforces it |
-| --- | --- |
-| **The tree is the state** | Agents never pass free text to each other. They read the tree and write typed nodes through tools, and every write is validated. Pipeline state is computed from the tree, never stored beside it. |
-| **Agents argue, humans decide** | No agent has a tool that approves, selects, shortlists, commits or archives. Only you do, and each action writes a Decision Journal entry. |
-| **Evidence integrity** | Every piece of evidence has a category. Code sets it from the source, so an agent cannot relabel a simulated interview or a document claim as customer evidence. Verbatim quotes are checked against the source. |
-| **Weak is allowed, hidden is not** | There is no minimum evidence count, but every opportunity shows its evidence strength, counted by *source* (five quotes from one interview are one voice). |
-| **Proposed is not executed, simulated is not validated** | An experiment only gets a result when it is completed. An assumption can only be supported or refuted by a completed experiment with a **real** result. |
-| **Coaches challenge, they don't do your work** | Coaches have no write tools. Feedback must quote what you actually did. Model answers are refused until the coach has challenged you once (or you ask for a hint). Scores need an observed action, or stay unscored. |
-| **Nothing is deleted** | Kills, stage restarts and "start over" archive, with a reason. Edits keep the previous value in the node's history. |
+Product teams do two things: **delivery** (building and shipping) and **discovery** (deciding *what* is worth building). Discovery is how a team finds out which customer needs are worth addressing, and which solutions will actually work, before spending months building the wrong thing.
 
-## Workspaces
+## What is continuous discovery?
 
-Each workspace is its own folder with its own tree, sessions and decisions. Create or switch
-them from the header of the web app.
+In *Continuous Discovery Habits*, Torres argues discovery should not be a one-off research phase. It should be a weekly habit: at minimum, the team that builds the product talks to customers every week and runs small research activities, all in pursuit of one clear **desired outcome**. Small, frequent learning beats a big study once a year.
 
-| Starts from | Evidence comes from | Category |
-| --- | --- | --- |
-| **Practice product**: the starter job tracker *Pipeline*, or a newly generated one | Synthetic interviews (Autonomous) or your own interviews with simulated customers (Coach) | `synthetic` |
-| **Product case**: upload PDF or Markdown | Exact excerpts of the document | `expert_observation`, or `real_customer` for customers quoted in it |
-| **Live product**: paste a URL | The Analyzer's walkthrough in a separate Chrome window | `expert_observation` |
-| Any (Autonomous) | Public reviews found by the Research Agent | `public_feedback` |
-| Any | Your own hypotheses | `inference` (never a quote) |
+## How it works in Torres' theory
 
-A practice scenario has a public brief (product, business model, segments, objectives,
-constraints, metrics, the challenge) and a hidden half (personas with hidden information
-and contradictions, the real customer problems, predefined experiment results). They are
-stored in separate files. The Autonomous agent never reads the hidden half.
+The central tool is the **Opportunity Solution Tree**, a picture of the paths your team might take to reach an outcome:
 
-## Agent 1: Autonomous Discovery
+```
+Outcome                      what you are trying to change (a customer behavior you can influence)
+ └─ Opportunities            unmet customer needs, pain points and desires you heard in interviews
+     └─ Solutions            ideas for the ONE opportunity you chose to work on
+         └─ Assumption tests the smallest experiments that could prove an idea wrong
+```
 
-Eight stages, each run by one agent. Each run ends with a Decision Journal entry: what it
-decided, why, the evidence, rejected alternatives, what is still uncertain, the next
-recommended activity, plus what code observed (inputs, tools used, nodes created).
+Torres' sequence (from [her article](https://www.producttalk.org/opportunity-solution-trees/)) starts with three prerequisites (a theory of your customer, a clear outcome, and three to four story-based interviews) and then nine steps: put the outcome at the top, map the opportunity space, choose a target opportunity, brainstorm solutions for it, choose three, break them into assumptions, test the riskiest ones, evaluate and decide. Opportunities must come from customer stories, never from your own head.
 
-| # | Stage | Agent | Writes | Key refusals |
+## How this app follows it
+
+Ten steps, in her order. **You cannot open a step until the one before it is complete**, and a step can only be completed when its requirements are met. The tree on the right updates as you type, shows which levels are still drafts, and the banner always tells you the next step.
+
+| # | Step | You write | The gate (enforced in code) | Coach |
 | --- | --- | --- | --- | --- |
-| 1 | Outcome framing | **Outcome Framer** | One *proposed* outcome: behavior, measurement, causal hypothesis, baseline/target only if evidenced, confidence, open questions | Feature-shaped outcomes, business metrics as the root, invented baselines, gaps in the causal chain |
-| 2 | Evidence collection | **Research Agent** | Evidence from transcripts, documents, public reviews (and the **Analyzer** for live products) | Feature requests, speculation, quotes not found in the source |
-| 3 | Opportunity identification | **Opportunity Finder** | Opportunities in the customer's voice, with segment, evidence and stated assumptions | Solution-shaped or internal phrasing |
-| 4 | Prioritization | **Prioritizer** | A recommendation: ranking, five lenses rated low/medium/high/unknown, criteria, deferred items, uncertainties | Ties, numeric false precision, picking the target |
-| 5 | Solution exploration | **Solution Generator** | 3-5 materially different solutions (count configurable) with mechanism, implementation, assumptions, drawbacks | A single idea; no non-software option; judging its own ideas |
-| 6 | Assumption mapping | **Assumption Mapper** | Assumptions in all four categories (desirability, usability, feasibility, viability), rated on uncertainty × damage, with a validation approach | Assumptions stated as facts; empty categories without a reason |
-| 7 | Experiment design | **Experiment Designer** | *Proposed* experiments for the riskiest assumptions: method, success/failure signals, cost, limitations, decision for each result | Describing a proposed test as run |
-| 8 | Learning and iteration | **Tree Steward** | Code checks after every write; an AI review that flags conflicting evidence, unsupported conclusions and what to revisit | Silent deletions; inventing problems |
+| 1 | Customer and value proposition | Segment, value, where you will find people to interview | All three filled in | Customer Coach |
+| 2 | Outcome | Business outcome; product outcome as a customer behavior with metric, baseline, target, timeframe; the causal link | All fields; warns if it reads like an output | Outcome Coach |
+| 3 | Interviews | Each real interview: participant label, date, story prompt, the story | At least 3; dated, not in the future; stories of at least 200 characters; no copied stories | Interview Coach |
+| 4 | Opportunity space | Experience-map moments, opportunities under them, parent-child structure | Every opportunity needs an **exact quote found in the interview text** you recorded; evidence from at least 2 interviews | Opportunity Coach |
+| 5 | Target | Four-factor assessment (sizing, market, company, customer) of at least 2 opportunities; one chosen | Effort is deliberately left out; warns if you reason about it | Prioritization Coach |
+| 6 | Ideas | Solutions for the target only | At least 6 ideas | Ideation Coach |
+| 7 | Three solutions | Pick exactly 3 and say why each differs | Exactly 3, each justified | Compare-and-Contrast Coach |
+| 8 | Assumptions | Story map; assumptions across desirability, viability, feasibility, usability, ethical; importance and evidence; the riskiest | Every type covered or explained; evidence above "low" needs a pointer; at least one riskiest per solution | Assumption Coach |
+| 9 | Test design | Method, plan, participants, success criteria | Criteria written, and confirmed as written *before* the test | Test Design Coach |
+| 10 | Results and decision | What you observed, the date, supported/refuted/inconclusive; a decision per solution; the next move | Real observations; decisions consistent with each other | Results Coach |
 
-**Live products start with research, not a goal.** For a URL workspace the stages are:
-desk research (the Research Agent reads the product site, pricing, docs, blog, careers,
-socials, press and reviews, and writes a company brief) → UX walkthrough (the Analyzer
-explores the public pages) → outcome framing from both → the rest of the cycle.
+If you edit an earlier step so it no longer passes, every later step locks again until you fix it. When a round ends, you can start the next one (same target with new ideas, or a new target); the old round is archived, never deleted. A **Tree Reviewer** can check the whole tree for gaps at any time.
 
-**Autopilot** (on by default) lets you watch the whole cycle end to end: the AI also takes
-the gate decisions. It accepts the proposed outcome, selects the Prioritizer's
-recommendation as the target, and a **Discovery Lead** agent shortlists 1-3 solutions.
-Each decision is logged with its rationale, alternatives and uncertainty. On autopilot
-the Analyzer opens Chrome itself, never logs in, and refuses anything that could change
-data. Turn autopilot off to make the gate decisions yourself or to explore a logged-in product.
+### The coaches
 
-**Your controls:** run end to end, or run the next step; pause between
-stages; approve or reject the outcome; accept the recommended target or pick another;
-shortlist and commit solutions; ask any stage to **reconsider** with your comment; **restart**
-a stage (its output is archived); add evidence yourself; edit nodes (every version is kept);
-record real experiment results (or reveal the simulated result in a practice product);
-export the tree and the report.
+Each coach is an AI agent with its own instructions drawn from Torres' method. A coach can only **read** the part of your project its step concerns and return a review. It cannot write, select, complete or change anything. Its rules:
 
-## Agent 2: Practice Coach
+- It must quote your exact words for every finding, and the app checks that the quote really is in your text. Findings with invented quotes are flagged.
+- It must not invent customers, quotes, numbers or results.
+- It suggests directions and questions, not rewrites of your work.
+- Its verdict is advice. You decide when to move on.
 
-You write every node yourself. One coach per step reads your work and responds.
+## Run it
 
-| Step | You do | The coach evaluates |
-| --- | --- | --- |
-| Outcome framing | Turn the ambiguous challenge into a measurable product outcome | Clarity, measurability, behavioral focus, causal reasoning, unsupported assumptions |
-| Customer interviews | Interview a **Customer Simulator** that stays in character, answers only what you ask and doesn't agree with leading questions | Neutral questions, past behavior, follow-ups, premature solutions, missed opportunities |
-| Opportunities | Record evidence from your transcripts; write and link opportunities | Problem/solution separation, traceability, synthesis, uncertainty awareness |
-| Prioritization | Choose a target and defend it to a demanding stakeholder | Trade-offs, evidence, frequency vs severity, what you postpone |
-| Solution ideation | Write competing solutions | Diversity, link to the opportunity, premature convergence, non-software options |
-| Assumptions | Map what must be true | Coverage of the four categories, testability, risk ranking |
-| Experiments | Design a cheap test; reveal its predefined simulated result and interpret it | Whether it reduces uncertainty; the result is never bent to favour your solution |
-| Reflection | End the session | The **Learning Coach** scores six competencies 1-5 (or leaves them unscored) and writes a Learning Journal entry |
+You need only a browser.
 
-The six competencies are outcome reasoning, interview technique, opportunity identification,
-prioritization, assumption testing, and learning and adaptation. The Learning Journal keeps
-every session across workspaces. Later coaching and generated scenarios read your recurring
-mistakes.
+- **Easiest:** download this repository and open `index.html`.
+- **Or** serve the folder, for example `python -m http.server`, and open `http://localhost:8000`.
 
-**Drills** start from a partly built tree, so you only practise one skill: outcome framing,
-interview technique, identifying needs, opportunity mapping, prioritization, ideation,
-assumptions, experiment design, contradictory evidence.
+Your project is saved in your browser. Use **Export project (.json)** to back it up or move it, **Export tree (.md)** to share the tree, **Import** to restore.
 
-## Data model
+### Turning on the coaches
 
-One tree per workspace (`tree.json`). Every node carries an owner, a status, evidence
-links and an append-only history.
+The gates work without any AI. To use the coaches, open **Settings** and paste your own [Anthropic API key](https://console.anthropic.com/). Reviews cost a few cents each. The key stays in your browser (forgotten when you close the tab unless you tick "remember") and is sent only to `api.anthropic.com`.
 
-| Level | Node | Parent | Statuses |
-| --- | --- | --- | --- |
-| 1 | Outcome | none (one per tree) | proposed, active, paused, retired |
-| 2 | Opportunity | Outcome or Opportunity | candidate, active, parked, killed |
-| 3 | Solution | Opportunity | proposed, in_test, committed, killed |
-| | Assumption | Solution | untested, testing, supported, refuted |
-| 4 | Experiment | Assumption | proposed, running, completed, cancelled |
-| | Evidence | none (linked by id) | raw, tagged, linked |
-| | Decision (journal) | none | logged |
+## Privacy
 
-Rules enforced on every write ([`cda/tree.py`](cda/tree.py), [`cda/models.py`](cda/models.py)):
-allowed parent types only; nothing under an archived node; batches all-or-nothing; atomic
-saves; unknown fields rejected; no delete function; supported/refuted only with a real
-result; a completed experiment needs a result and its kind; only listed fields are editable.
-Trees saved by the earlier version are upgraded when loaded.
+- No account, no backend, no analytics. The app is static files.
+- A coach review sends the text of that step, including your interview notes, to Anthropic using your key. **Anonymize participants** and do not use data you may not share.
+- Anyone who can use your browser profile can read the saved project and a remembered key.
 
-## Safety
+## What this app cannot do
 
-- **Locked-down agents.** No built-in tools (the Research Agent gets WebSearch only), no
-  personal Claude settings, only their own tools, and a turn and dollar cap per run.
-- **Builder fence.** A permission callback refuses any path outside the workspace's `app/` folder.
-- **Analyzer gate** ([`cda/agents/analyzer.py`](cda/agents/analyzer.py)): reading and navigating
-  within the product is allowed; save, send, delete, pay, submit, Enter or leaving the site
-  need your approval; scripts and uploads are refused.
-- **Separate browser profile** (`data/browser-profile/`). You log in yourself.
-- **Local only.** The web app listens on `127.0.0.1`; vibecoded apps are served from port 8001.
+- It cannot talk to your customers. You run the interviews and the tests outside the app.
+- It cannot prove an interview happened. It makes invention hard (dates, minimum story length, no duplicate stories, exact-quote evidence) but it trusts you to be honest.
+- The numbers in the gates (3 interviews, 6 ideas, 200-character stories) are guard-rails chosen by this app, except "three solutions" and "three to four interviews", which follow Torres. Change them in [`app/framework.js`](app/framework.js).
+- It is a learning and thinking tool, not a substitute for the book or for a product trio working together.
 
-## Setup
-
-Requires Python 3.12+, Node.js (for the Analyzer) and Google Chrome (for the Analyzer).
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-copy .env.example .env        # then put your key in .env: ANTHROPIC_API_KEY=sk-ant-...
-```
-
-Rough costs (pay-as-you-go): a full autonomous cycle $0.30-0.60, a generated scenario up to
-$1.50, one interview question about $0.01-0.03, one coaching reply $0.02-0.10, a session
-review up to $0.50, an Analyzer run $0.50-2. The model and caps are in [`cda/config.py`](cda/config.py).
-
-## Run
-
-**Web app** (recommended): `.\.venv\Scripts\python.exe -m cda.web`, then open <http://127.0.0.1:8000>.
-
-The app has one main activity per screen; everything else opens on demand:
-
-| Sidebar | What it is for |
-| --- | --- |
-| **Discovery Tree** | The OST as a canvas: click a card to open the inspector, double-click to focus a branch, drag to pan, scroll to zoom, filter by level. Assumptions and tests stay folded under solutions until you open them. |
-| **Observe AI** | The current stage, progress, one-line summary and the run/pause control; below it, the execution history as a timeline whose entries open to show rationale, alternatives, evidence and uncertainty. |
-| **Practice** | The current exercise with one task and one main action; coach feedback, your tree, sources and progress sit in tabs underneath. |
-| **Evidence** | Research tools (synthesis, desk research, walkthrough, public reviews) and the searchable, filterable evidence library with linking. |
-| **Activity** | The Decision Journal and the integrity checks. |
-| **Settings** | Autopilot, exports, keyboard shortcuts, start over. |
-
-The inspector saves text edits automatically (the old value stays in the history). Raw agent
-logs live in **Developer details** (<kbd>Ctrl</kbd>+<kbd>`</kbd>). `Ctrl+K` opens the command palette, `/` searches,
-`F` fits the tree, `Esc` closes the inspector. `?view=tree` (or observe, practice, evidence,
-activity) links straight to a view.
-
-**Always on, with auto-reload** (Windows): a scheduled task, "Continuous Discovery Agents",
-runs [`cda/serve.py`](cda/serve.py) at login and restarts the app when a Python file under
-`cda/` changes, never while an agent is running. Logs: `data/logs/server.log`.
-
-```powershell
-Start-ScheduledTask -TaskName "Continuous Discovery Agents"        # start now
-.\.venv\Scripts\python.exe -m cda.serve --status                  # is it running?
-.\.venv\Scripts\python.exe -m cda.serve --stop                    # stop until next login
-```
-
-**Command line** (`python -m cda --help` lists everything):
-
-```powershell
-.\.venv\Scripts\python.exe -m cda new "Retention" --kind scenario                       # Agent 1, starter product
-.\.venv\Scripts\python.exe -m cda auto                                                  # run until a decision is needed
-.\.venv\Scripts\python.exe -m cda status out-001 active --reason "baseline verified"
-.\.venv\Scripts\python.exe -m cda reconsider prioritize "weigh the visa-deadline segment higher"
-.\.venv\Scripts\python.exe -m cda new "Practice" --kind scenario --mode coach            # Agent 2
-.\.venv\Scripts\python.exe -m cda interview dana                                        # chat in the terminal
-.\.venv\Scripts\python.exe -m cda coach outcome "Here is my outcome..." 
-.\.venv\Scripts\python.exe -m cda new "Prio drill" --kind scenario --mode coach --drill prioritization
-.\.venv\Scripts\python.exe -m cda export --md
-```
-
-## Project layout
+## For developers
 
 ```text
-cda/
-  agents/          one file per agent + runner.py (shared, locked-down setup, journal entries)
-    prompts/       each agent's and coach's instructions as plain text
-  coach/           Agent 2: simulator.py, coaches.py, journal.py
-  models.py        node types and single-node rules
-  tree.py          the tree: validation, structure rules, edits, results, archive, atomic save
-  tools.py         what each agent is allowed to do (custom tools + code checks)
-  checks.py        evidence strength and the Tree Steward's code checks
-  pipeline.py      Agent 1's stages, gates, autorun, restart, reconsider
-  scenario.py      practice scenarios: public brief vs hidden truths
-  drills.py        focused drills and their seeded trees
-  export.py        JSON and Markdown export
-  pm.py            your decisions, each logged in the Decision Journal
-  workspace.py     workspaces (mode, kind, drill), uploads, PDF-to-text
-  browser.py       the Analyzer's Chrome window
-  web.py           FastAPI server (8000) + app preview server (8001)
-  cli.py           python -m cda
-  static/          the web page
-  starter/         starter scenario, 3 synthetic transcripts, job-tracker app, empty app
-data/workspaces/   one folder per workspace (not in git)
-data/learning_journal.json   the Learning Journal, across workspaces
-tests/             rules tests, no API calls
+index.html          the page
+app/framework.js    the ten steps and the app's rule numbers
+app/model.js        the project data and safe add/remove/archive operations
+app/rules.js        the gates: validate(project, step), stepStates(project)
+app/tree.js         builds the tree and the Markdown export
+app/coach.js        one prompt per coach, the forced JSON review, the API call
+app/ui.js           the interface (user text is never inserted as HTML)
+tests/              node --test tests/workflow.test.js  (the fixture is placeholder text for the rules only)
 ```
 
-## Tests
+No build step, no dependencies. Run the tests with `node --test tests/workflow.test.js` (Node 20+).
 
-```powershell
-.\.venv\Scripts\python.exe -m pytest -q
-```
-
-82 tests cover the tree rules, evidence categories and strength, experiments and results,
-edits and history, prioritization, the Decision Journal, the pipeline gates and restarts,
-coach workspaces, drills, the interview transcript, the coaching guardrails, the Learning
-Journal, public-feedback quoting, export, the Builder's fence and the Analyzer's classifier.
-None of them call the API.
-
-## Known limitations
-
-- Practice evidence is synthetic and document/walkthrough evidence is expert observation.
-  Real discovery still needs real customer interviews.
-- Drills use the starter scenario's seeded tree; generated scenarios support full simulations only.
-- Public review search depends on pages being readable without JavaScript.
-- The Analyzer doesn't pause for typing that isn't submitted: use a test account on real products.
-- Voice interviews and adaptive difficulty beyond "use past mistakes" (PRD P2) are not built.
-- Single user, local only; no git history of tree writes yet.
+Model ids are configurable in Settings; the default is `claude-sonnet-5-5`.

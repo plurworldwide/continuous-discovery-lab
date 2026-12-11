@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Continuous Discovery: a guided Opportunity Solution Tree</title>
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body>
+<header id="header" class="header"></header>
+<div id="banner" class="banner"></div>
+<div class="layout">
+  <nav id="stepper" class="stepper" aria-label="Steps"></nav>
+  <main id="work" class="work"></main>
+  <aside id="tree" class="treepanel" aria-label="Opportunity Solution Tree"></aside>
+</div>
+<footer class="footer">
+  An unofficial, independent tool based on Teresa Torres' <em>Continuous Discovery Habits</em>. Not affiliated with or endorsed by Teresa Torres or Product Talk.
+  Your project lives only in this browser; export it to keep it.
+</footer>
+<input type="file" id="importfile" accept="application/json" hidden>
+<dialog id="settings"><div id="settingsbody"></div></dialog>
+<dialog id="fulltree" class="full"><div class="treehead"><strong>Opportunity Solution Tree</strong><button type="button" class="ghost small" onclick="document.getElementById('fulltree').close()">Close</button></div><div id="fullbody"></div></dialog>
+<script src="app/framework.js"></script>
+<script src="app/model.js"></script>
+<script src="app/rules.js"></script>
+<script src="app/tree.js"></script>
+<script src="app/coach.js"></script>
+<script src="app/ui.js"></script>
+</body>
+</html>

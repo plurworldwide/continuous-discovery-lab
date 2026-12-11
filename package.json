@@ -1,0 +1,7 @@
+{
+  "name": "continuous-discovery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A guided, step-gated Opportunity Solution Tree workflow after Teresa Torres, with AI coaches.",
+  "scripts": { "test": "node --test tests/workflow.test.js" }
+}
